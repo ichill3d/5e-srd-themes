@@ -22,6 +22,15 @@ RULE_WORDS = ("can't cannot don't doesn't isn't aren't mustn't not no never unle
 FLAVOR = {("Subclasses", "summary"), ("Subclasses", "description"), ("Magic-Schools", "description")}
 
 
+# Mistakes in the English source that a setting corrects: {text: corrected}.
+SOURCE_ERRORS = {
+    " Lamp (5 SP)": "",  # the end of the Ladder text belongs to the next item
+    "11/2 pints": "1 1/2 pints",
+    "Fiendwhich": "Fiend-which",
+    "10-footby-20": "10-foot-by-20",
+}
+
+
 def load(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
@@ -55,7 +64,9 @@ class Check:
         unrecorded = set(self.locked["names_without_record"])
         # Texts also use the second half of a name alone ("Giant Ancestry: Fire's Burn").
         with_halves = lambda names: {h for n in names for h in (n, n.split(": ")[-1])}
-        self.old = words(with_halves(old_names))
+        # Celestial is a language with a new name and a creature type that never changes: check it as a term.
+        fixed = {t for group, items in self.locked.items() if group not in ("files", "fields", "name_prefixes") for t in items}
+        self.old = words(with_halves(old_names) - fixed)
         self.new = words(with_halves(self.glossary.values()))
         # A record that keeps its name may contain an old name ("Minor Illusion"): hide it first.
         self.keeps = words(n for n in (stays | unrecorded) - old_names if self.old.search(n))
@@ -125,6 +136,8 @@ class Check:
             self.problems.append(f"{where}: {en!r} changed to {new!r}")
 
     def text(self, en, new, where, flavor=False):
+        for wrong, right in SOURCE_ERRORS.items():
+            en = en.replace(wrong, right)
         new = self.new.sub("#", self.keeps.sub("#", new))
         left = self.old.findall(new)
         if left:

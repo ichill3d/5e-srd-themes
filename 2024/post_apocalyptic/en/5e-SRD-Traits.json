@@ -60,7 +60,7 @@
   {
     "index": "elven-lineage",
     "name": "Sleepless Lineage",
-    "description": "Your people scattered after the collapse, and your lineage grants you supernatural abilities. Choose a lineage from the Sleepless Lineages table. You gain the level 1 benefit of that lineage.\nWhen you reach character levels 3 and 5, you learn a higher-level spell, as shown on the table.\nYou always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have of the appropriate level.\nSleepless Lineages\nTunnelfolk\nLevel 1. The range of your Darkvision increases to 120 feet. You also know the Dancing Lights cantrip.\nLevel 3. Faerie Fire\nLevel 5. Darkness\nTowerfolk\nLevel 1. You know the Prestidigitation cantrip. Whenever you finish a Long Rest, you can replace that cantrip with a different cantrip from the Mutationist spell list.\nLevel 3. Detect Magic\nLevel 5. Misty Step\nGreenfolk\nLevel 1. Your Speed increases to 35 feet. You also know the Druidcraft cantrip.\nLevel 3. Longstrider\nLevel 5. Pass without Trace\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the lineage)."
+    "description": "Your people scattered after the collapse, and your lineage grants you supernatural abilities. Choose a lineage from the Sleepless Lineages table. You gain the level 1 benefit of that lineage.\nWhen you reach character levels 3 and 5, you learn a higher-level spell, as shown on the table.\nYou always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have of the appropriate level.\nSleepless Lineages\nTunnelfolk\nLevel 1. The range of your Darkvision increases to 120 feet. You also know the Drifting Lights cantrip.\nLevel 3. Glow Dust\nLevel 5. Darkness\nTowerfolk\nLevel 1. You know the Small Tricks cantrip. Whenever you finish a Long Rest, you can replace that cantrip with a different cantrip from the Mutationist spell list.\nLevel 3. Sense Power\nLevel 5. Smoke Step\nGreenfolk\nLevel 1. Your Speed increases to 35 feet. You also know the Wildcraft cantrip.\nLevel 3. Long Stride\nLevel 5. Leave No Trace\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the lineage)."
   },
   {
     "index": "fey-ancestry",
@@ -69,12 +69,12 @@
   {
     "index": "fiendish-legacy",
     "name": "Machine Legacy",
-    "description": "A machine mind altered your ancestors and left you a legacy that grants you supernatural abilities. Choose a legacy from the Machine Legacies table. You gain the level 1 benefit of the chosen legacy.\nWhen you reach character levels 3 and 5, you learn a higher-level spell, as shown on the table.\nYou always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have of the appropriate level.\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the legacy).\nMachine Legacies\nPlague.\nLevel 1. You have Resistance to Poison damage. You also know the Poison Spray cantrip.\nLevel 3. Ray of Sickness\nLevel 5. Hold Person\nGrave.\nLevel 1. You have Resistance to Necrotic damage. You also know the Chill Touch cantrip.\nLevel 3. False Life\nLevel 5. Ray of Enfeeblement\nFurnace.\nLevel 1. You have Resistance to Fire damage. You also know the Fire Bolt cantrip.\nLevel 3. Hellish Rebuke\nLevel 5. Darkness"
+    "description": "A machine mind altered your ancestors and left you a legacy that grants you supernatural abilities. Choose a legacy from the Machine Legacies table. You gain the level 1 benefit of the chosen legacy.\nWhen you reach character levels 3 and 5, you learn a higher-level spell, as shown on the table.\nYou always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have of the appropriate level.\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the legacy).\nMachine Legacies\nPlague.\nLevel 1. You have Resistance to Poison damage. You also know the Toxic Spray cantrip.\nLevel 3. Sickness Ray\nLevel 5. Seize Person\nGrave.\nLevel 1. You have Resistance to Necrotic damage. You also know the Grave Touch cantrip.\nLevel 3. Borrowed Time\nLevel 5. Weakening Ray\nFurnace.\nLevel 1. You have Resistance to Fire damage. You also know the Flame Dart cantrip.\nLevel 3. Burn Back\nLevel 5. Darkness"
   },
   {
     "index": "giant-ancestry",
     "name": "Hauler Strain",
-    "description": "You are descended from Giants, laborers whom mutation made enormous. Choose one of the following benefits—a supernatural gift of your strain; you can use the chosen benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest:\nBlink Jump (Cloud Giant). As a Bonus Action, you magically teleport up to 30 feet to an unoccupied space you can see.\nBurning Skin (Fire Giant). When you hit a target with an attack roll and deal damage to it, you can also deal 1d10 Fire damage to that target.\nChilling Grip (Frost Giant). When you hit a target with an attack roll and deal damage to it, you can also deal 1d6 Cold damage to that target and reduce its Speed by 10 feet until the start of your next turn.\nHeavy Hands (Hill Giant). When you hit a Large or smaller creature with an attack roll and deal damage to it, you can give that target the Prone condition.\nThick Bones (Stone Giant). When you take damage, you can take a Reaction to roll 1d12. Add your Constitution modifier to the number rolled and reduce the damage by that total.\nThunderclap (Storm Giant). When you take damage from a creature within 60 feet of you, you can take a Reaction to deal 1d8 Thunder damage to that creature."
+    "description": "You are descended from Giants, laborers whom mutation made enormous. Choose one of the following benefits—a supernatural gift of your strain; you can use the chosen benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest:\nFlicker Jump (Cloud Giant). As a Bonus Action, you magically teleport up to 30 feet to an unoccupied space you can see.\nBurning Skin (Fire Giant). When you hit a target with an attack roll and deal damage to it, you can also deal 1d10 Fire damage to that target.\nChilling Grip (Frost Giant). When you hit a target with an attack roll and deal damage to it, you can also deal 1d6 Cold damage to that target and reduce its Speed by 10 feet until the start of your next turn.\nHeavy Hands (Hill Giant). When you hit a Large or smaller creature with an attack roll and deal damage to it, you can give that target the Prone condition.\nThick Bones (Stone Giant). When you take damage, you can take a Reaction to roll 1d12. Add your Constitution modifier to the number rolled and reduce the damage by that total.\nThunderclap (Storm Giant). When you take damage from a creature within 60 feet of you, you can take a Reaction to deal 1d8 Thunder damage to that creature."
   },
   {
     "index": "giant-ancestry-clouds-jaunt",
@@ -107,7 +107,7 @@
   {
     "index": "gnomish-lineage",
     "name": "Tinkerfolk Lineage",
-    "description": "Your family's craft runs in the blood, and your lineage grants you supernatural abilities. Choose one of the following options; whichever one you choose, Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the lineage):\nThicket Tinker. You know the Minor Illusion cantrip. You also always have the Speak with Animals spell prepared. You can cast it without a spell slot a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest. You can also use any spell slots you have to cast the spell.\nScrap Tinker. You know the Mending and Prestidigitation cantrips. In addition, you can spend 10 minutes casting Prestidigitation to create a Tiny device built from scrap (AC 5, 1 HP), such as a toy, fire starter, or music box. When you create the device, you determine its function by choosing one effect from Prestidigitation; the device produces that effect whenever you or another creature takes a Bonus Action to activate it with a touch. If the chosen effect has options within it, you choose one of those options for the device when you create it.\nFor example, if you choose the spell's ignite-extinguish effect, you determine whether the device ignites or extinguishes fire; the device doesn't do both. You can have three such devices in existence at a time, and each falls apart 8 hours after its creation or when you dismantle it with a touch as a Utilize action."
+    "description": "Your family's craft runs in the blood, and your lineage grants you supernatural abilities. Choose one of the following options; whichever one you choose, Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the lineage):\nThicket Tinker. You know the Small Projection cantrip. You also always have the Speak with Animals spell prepared. You can cast it without a spell slot a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest. You can also use any spell slots you have to cast the spell.\nScrap Tinker. You know the Field Repair and Small Tricks cantrips. In addition, you can spend 10 minutes casting Small Tricks to create a Tiny device built from scrap (AC 5, 1 HP), such as a toy, fire starter, or music box. When you create the device, you determine its function by choosing one effect from Small Tricks; the device produces that effect whenever you or another creature takes a Bonus Action to activate it with a touch. If the chosen effect has options within it, you choose one of those options for the device when you create it.\nFor example, if you choose the spell's ignite-extinguish effect, you determine whether the device ignites or extinguishes fire; the device doesn't do both. You can have three such devices in existence at a time, and each falls apart 8 hours after its creation or when you dismantle it with a touch as a Utilize action."
   },
   {
     "index": "gnomish-lineage-forest-gnome",
@@ -116,7 +116,7 @@
   {
     "index": "gnomish-lineage-rock-gnome",
     "name": "Tinkerfolk Lineage: Scrap Tinker",
-    "description": "You know the Prestidigitation cantrip. In addition, you can spend 10 minutes casting Prestidigitation to create a Tiny device built from scrap (AC 5, 1 HP), such as a toy, fire starter, or music box. When you create the device, you determine its function by choosing one effect from Prestidigitation; the device produces that effect whenever you or another creature takes a Bonus Action to activate it with a touch. If the chosen effect has options within it, you choose one of those options for the device when you create it. For example, if you choose the spell’s ignite-extinguish effect, you determine whether the device ignites or extinguishes fire; the device doesn’t do both. You can have three such devices in existence at a time, and each falls apart 8 hours after its creation or when you dismantle it with a touch as a Utilize action."
+    "description": "You know the Small Tricks cantrip. In addition, you can spend 10 minutes casting Small Tricks to create a Tiny device built from scrap (AC 5, 1 HP), such as a toy, fire starter, or music box. When you create the device, you determine its function by choosing one effect from Small Tricks; the device produces that effect whenever you or another creature takes a Bonus Action to activate it with a touch. If the chosen effect has options within it, you choose one of those options for the device when you create it. For example, if you choose the spell’s ignite-extinguish effect, you determine whether the device ignites or extinguishes fire; the device doesn’t do both. You can have three such devices in existence at a time, and each falls apart 8 hours after its creation or when you dismantle it with a touch as a Utilize action."
   },
   {
     "index": "halfling-nimbleness",
@@ -125,12 +125,97 @@
   {
     "index": "high-elf-cantrip-versatility",
     "name": "Towerfolk: Cantrip Versatility",
-    "description": "You know the Prestidigitation cantrip. Whenever you finish a Long Rest, you can replace that cantrip with a different cantrip from the Mutationist spell list."
+    "description": "You know the Small Tricks cantrip. Whenever you finish a Long Rest, you can replace that cantrip with a different cantrip from the Mutationist spell list."
+  },
+  {
+    "index": "lineage-spell-chill-touch",
+    "name": "Grave Touch",
+    "description": "You know the spell Grave Touch."
+  },
+  {
+    "index": "lineage-spell-dancing-lights",
+    "name": "Drifting Lights",
+    "description": "You know the spell Drifting Lights."
+  },
+  {
+    "index": "lineage-spell-druidcraft",
+    "name": "Wildcraft",
+    "description": "You know the cantrip Wildcraft."
+  },
+  {
+    "index": "lineage-spell-detect-magic",
+    "name": "Sense Power",
+    "description": "You know the spell Sense Power."
+  },
+  {
+    "index": "lineage-spell-faerie-fire",
+    "name": "Glow Dust",
+    "description": "You know the spell Glow Dust."
+  },
+  {
+    "index": "lineage-spell-false-life",
+    "name": "Borrowed Time",
+    "description": "You know the spell Borrowed Time."
+  },
+  {
+    "index": "lineage-spell-fire-bolt",
+    "name": "Flame Dart",
+    "description": "You know the spell Flame Dart."
+  },
+  {
+    "index": "lineage-spell-hellish-rebuke",
+    "name": "Burn Back",
+    "description": "You know the spell Burn Back."
+  },
+  {
+    "index": "lineage-spell-hold-person",
+    "name": "Seize Person",
+    "description": "You know the spell Seize Person."
+  },
+  {
+    "index": "lineage-spell-longstrider",
+    "name": "Long Stride",
+    "description": "You learn the spell Long Stride."
+  },
+  {
+    "index": "lineage-spell-mending",
+    "name": "Field Repair",
+    "description": "You know the cantrip Field Repair."
+  },
+  {
+    "index": "lineage-spell-minor-illusion",
+    "name": "Small Projection",
+    "description": "You know the spell Small Projection."
+  },
+  {
+    "index": "lineage-spell-misty-step",
+    "name": "Smoke Step",
+    "description": "You know the spell Smoke Step."
+  },
+  {
+    "index": "lineage-spell-pass-without-trace",
+    "name": "Leave No Trace",
+    "description": "You learn the spell Leave No Trace."
+  },
+  {
+    "index": "lineage-spell-poison-spray",
+    "name": "Toxic Spray",
+    "description": "You know the spell Toxic Spray."
+  },
+  {
+    "index": "lineage-spell-ray-of-enfeeblement",
+    "name": "Weakening Ray",
+    "description": "You know the spell Weakening Ray."
+  },
+  {
+    "index": "lineage-spell-ray-of-sickness",
+    "name": "Sickness Ray",
+    "description": "You know the spell Sickness Ray."
   },
   {
     "index": "otherworldly-presence",
     "name": "Unsettling Presence",
-    "description": "You know the Thaumaturgy cantrip. When you cast it with this trait, the spell uses the same spellcasting ability you use for your Machine Legacy trait."
+    "description": "You know the Small Wonders cantrip. When you cast it with this trait, the spell uses the same spellcasting ability you use for your Machine Legacy trait."
   },
   {
     "index": "stonecunning",

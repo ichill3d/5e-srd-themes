@@ -10,5 +10,9 @@
   {
     "index": "holy-symbols",
     "name": "Relics"
+  },
+  {
+    "index": "potions",
+    "name": "Brews"
   }
 ]

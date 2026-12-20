@@ -5,7 +5,7 @@ The D&D 5e rules (SRD 5.2, 2024) reworded for other settings. Only names and des
 | Setting | Folder | Status |
 |---|---|---|
 | Sci-Fi | `2024/scifi` | Brief only |
-| Post-Apocalyptic | `2024/post_apocalyptic` | Classes, features, species and small files written. Items, spells and monsters to do |
+| Post-Apocalyptic | `2024/post_apocalyptic` | Classes, features, species, equipment, spells and small files written. Magic items, poisons and monsters to do |
 | Horror | `2024/horror` | Brief only |
 | Cyberpunk | `2024/cyberpunk` | Brief only |
 | Steampunk | `2024/steampunk` | Brief only |

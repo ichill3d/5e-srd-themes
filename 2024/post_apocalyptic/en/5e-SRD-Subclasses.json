@@ -59,7 +59,7 @@
       },
       {
         "name": "Mercy Creed Spells",
-        "description": "Your vow to this creed ensures you always have certain spells ready. When you reach a Preacher level specified in the Mercy Creed Spells table, you thereafter always have the listed spells prepared.\nMercy Creed Spells\nPreacher Level\nPrepared Spells\n3 Aid, Bless, Cure Wounds,\nLesser Restoration\n5 Mass Healing Word, Revivify\n7 Aura of Life, Death Ward\n9 Greater Restoration, Mass Cure Wounds"
+        "description": "Your vow to this creed ensures you always have certain spells ready. When you reach a Preacher level specified in the Mercy Creed Spells table, you thereafter always have the listed spells prepared.\nMercy Creed Spells\nPreacher Level\nPrepared Spells\n3 Aid, Good Omen, Patch Wounds,\nQuick Cleanse\n5 Mass Quick Patch, Jump-Start\n7 Life Support, Cheat Death\n9 Deep Cleanse, Mass Patch Wounds"
       },
       {
         "name": "Keep Breathing",
@@ -83,7 +83,7 @@
     "features": [
       {
         "name": "Circle of the Scarred Land Spells",
-        "description": "Whenever you finish a Long Rest, choose one type of land: arid, polar, temperate, or tropical. Consult the table below that corresponds to the chosen type; you have the spells listed for your Wildkin level and lower prepared.\nArid Land\nWildkin Level Circle Spells\n3 Blur, Burning Hands, Fire Bolt\n5 Fireball\n7 Blight\n9 Wall of Stone\nPolar Land\nWildkin Level Circle Spells\n3 Fog Cloud, Hold Person, Ray of Frost\n5 Sleet Storm\n7 Ice Storm\n9 Cone of Cold\nTemperate Land\nWildkin Level Circle Spells\n3 Misty Step, Shocking Grasp, Sleep\n5 Lightning Bolt\n7 Freedom of Movement\n9 Tree Stride\nTropical Land\nWildkin Level Circle Spells\n3 Acid Splash, Ray of Sickness, Web\n5 Stinking Cloud\n7 Polymorph\n9 Insect Plague"
+        "description": "Whenever you finish a Long Rest, choose one type of land: arid, polar, temperate, or tropical. Consult the table below that corresponds to the chosen type; you have the spells listed for your Wildkin level and lower prepared.\nArid Land\nWildkin Level Circle Spells\n3 Heat Haze, Flame Spray, Flame Dart\n5 Fuel Blast\n7 Wither\n9 Wall of Stone\nPolar Land\nWildkin Level Circle Spells\n3 Smoke Screen, Seize Person, Frost Ray\n5 Freezing Sleet\n7 Hailstorm\n9 Deep Freeze\nTemperate Land\nWildkin Level Circle Spells\n3 Smoke Step, Live Wire, Sleep\n5 Arc Bolt\n7 Slip Free\n9 Tree Step\nTropical Land\nWildkin Level Circle Spells\n3 Acid Splash, Sickness Ray, Web\n5 Gas Cloud\n7 Forced Mutation\n9 Locust Swarm"
       },
       {
         "name": "Bloom and Blight",
@@ -167,7 +167,7 @@
     "features": [
       {
         "name": "Oath of the Last Light Spells",
-        "description": "The magic of your oath ensures you always have certain spells ready; when you reach an Oathbound level specified in the Oath of the Last Light Spells table, you thereafter always have the listed spells prepared.\n\nOath of the Last Light Spells\nOathbound Level / Spells\n3 / Protection from Evil and Good, Shield of Faith\n5 / Aid, Zone of Truth\n9 / Beacon of Hope, Dispel Magic\n13 / Freedom of Movement, Guardian of Faith\n17 / Commune, Flame Strike"
+        "description": "The magic of your oath ensures you always have certain spells ready; when you reach an Oathbound level specified in the Oath of the Last Light Spells table, you thereafter always have the listed spells prepared.\n\nOath of the Last Light Spells\nOathbound Level / Spells\n3 / Ward Off the Unnatural, Faith Field\n5 / Aid, Truth Field\n9 / Signal of Hope, Cut Power\n13 / Slip Free, Relic Guardian\n17 / Ask the Relic, Skyfire"
       },
       {
         "name": "Beacon Weapon",
@@ -179,7 +179,7 @@
       },
       {
         "name": "Sheltering Smite",
-        "description": "Your magical smite now radiates protective energy. Whenever you cast Divine Smite, you and your allies have Half Cover while in your Aura of Protection.\nThe aura has this benefit until the start of your next turn."
+        "description": "Your magical smite now radiates protective energy. Whenever you cast Faithful Smite, you and your allies have Half Cover while in your Aura of Protection.\nThe aura has this benefit until the start of your next turn."
       },
       {
         "name": "Full Beacon",
@@ -194,7 +194,7 @@
     "features": [
       {
         "name": "Hunter's Lore",
-        "description": "You can read scent, spoor, and scars to reveal certain strengths and weaknesses of your prey. While a creature is marked by your Hunter's Mark, you know whether that creature has any Immunities, Resistances, or Vulnerabilities, and if the creature has any, you know what they are."
+        "description": "You can read scent, spoor, and scars to reveal certain strengths and weaknesses of your prey. While a creature is marked by your Mark Prey, you know whether that creature has any Immunities, Resistances, or Vulnerabilities, and if the creature has any, you know what they are."
       },
       {
         "name": "Hunter's Prey",
@@ -206,7 +206,7 @@
       },
       {
         "name": "Superior Hunter's Prey",
-        "description": "Once per turn when you deal damage to a creature marked by your Hunter's Mark, you can also deal that spell's extra damage to a different creature that you can see within 30 feet of the first creature."
+        "description": "Once per turn when you deal damage to a creature marked by your Mark Prey, you can also deal that spell's extra damage to a different creature that you can see within 30 feet of the first creature."
       },
       {
         "name": "Superior Hunter's Defense",
@@ -222,7 +222,7 @@
     "features": [
       {
         "name": "Fast Hands",
-        "description": "As a Bonus Action, you can do one of the following.\n  Sleight of Hand. Make a Dexterity (Sleight of Hand) check to pick a lock or disarm a trap with Thieves' Tools or to pick a pocket.\n  Use an Object. Take the Utilize action, or take the Magic action to use a magic item that requires that action."
+        "description": "As a Bonus Action, you can do one of the following.\n  Sleight of Hand. Make a Dexterity (Sleight of Hand) check to pick a lock or disarm a trap with Looters' Tools or to pick a pocket.\n  Use an Object. Take the Utilize action, or take the Magic action to use a magic item that requires that action."
       },
       {
         "name": "Ruin Climber",
@@ -234,7 +234,7 @@
       },
       {
         "name": "Work Any Relic",
-        "description": "You've learned how to get the most out of old-world devices and other magic items, granting you the following benefits.\n  Attunement. You can attune to up to four magic items at once.\n  Charges. Whenever you use a magic item property that expends charges, roll 1d6. On a roll of 6, you use the property without expending the charges.\n  Scrolls. You can use any Spell Scroll, using Intelligence as your spellcasting ability for the spell. If the spell is a cantrip or a level 1 spell, you can cast it reliably. If the scroll contains a higher-level spell, you must first succeed on an Intelligence (Arcana) check (DC 10 plus the spell's level). On a successful check, you cast the spell from the scroll. On a failed check, the scroll disintegrates."
+        "description": "You've learned how to get the most out of old-world devices and other magic items, granting you the following benefits.\n  Attunement. You can attune to up to four magic items at once.\n  Charges. Whenever you use a magic item property that expends charges, roll 1d6. On a roll of 6, you use the property without expending the charges.\n  Scrolls. You can use any Spell Printout, using Intelligence as your spellcasting ability for the spell. If the spell is a cantrip or a level 1 spell, you can cast it reliably. If the scroll contains a higher-level spell, you must first succeed on an Intelligence (Arcana) check (DC 10 plus the spell's level). On a successful check, you cast the spell from the scroll. On a failed check, the scroll disintegrates."
       },
       {
         "name": "Looter's Reflexes",
@@ -254,7 +254,7 @@
       },
       {
         "name": "Apex Blood Spells",
-        "description": "When you reach a Radborn level specified in the Apex Blood Spells table, you thereafter always have the listed spells prepared.\nApex Blood Spells\nRadborn\nLevel Spells\n3 Alter Self, Chromatic Orb, Command,\nDragon’s Breath\n5 Fear, Fly\n7 Arcane Eye, Charm Monster\n9 Legend Lore, Summon Dragon"
+        "description": "When you reach a Radborn level specified in the Apex Blood Spells table, you thereafter always have the listed spells prepared.\nApex Blood Spells\nRadborn\nLevel Spells\n3 Shift Flesh, Unstable Core, Command,\nApex Breath\n5 Fear, Fly\n7 Spy Eye, Sway Monster\n9 Old Stories, Call the Apex"
       },
       {
         "name": "Blood Affinity",
@@ -266,7 +266,7 @@
       },
       {
         "name": "Apex Companion",
-        "description": "You can cast Summon Dragon without a Material component. You can also cast it once without a spell slot, and you regain the ability to cast it in this way when you finish a Long Rest.\n  Whenever you start casting the spell, you can modify it so that it doesn't require Concentration. If you do so, the spell's duration becomes 1 minute for that casting."
+        "description": "You can cast Call the Apex without a Material component. You can also cast it once without a spell slot, and you regain the ability to cast it in this way when you finish a Long Rest.\n  Whenever you start casting the spell, you can modify it so that it doesn't require Concentration. If you do so, the spell's duration becomes 1 minute for that casting."
       }
     ]
   },
@@ -282,7 +282,7 @@
       },
       {
         "name": "Cruel Mind Spells",
-        "description": "The mind in your implant ensures you always have certain spells ready; when you reach a Host level specified in the Cruel Mind Spells table, you thereafter always have the listed spells prepared.\nCruel Mind Spells\nHost Level Spells\n3 Burning Hands, Command,\nScorching Ray, Suggestion\n5 Fireball, Stinking Cloud\n7 Fire Shield, Wall of Fire\n9 Geas, Insect Plague"
+        "description": "The mind in your implant ensures you always have certain spells ready; when you reach a Host level specified in the Cruel Mind Spells table, you thereafter always have the listed spells prepared.\nCruel Mind Spells\nHost Level Spells\n3 Flame Spray, Command,\nBurning Rays, Suggestion\n5 Fuel Blast, Gas Cloud\n7 Flame Coat, Wall of Fire\n9 Binding Order, Locust Swarm"
       },
       {
         "name": "Rigged Odds",

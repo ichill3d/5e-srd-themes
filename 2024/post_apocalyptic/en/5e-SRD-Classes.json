@@ -1,17 +1,27 @@
 [
   {
     "index": "barbarian",
-    "name": "Ravager"
+    "name": "Ravager",
+    "starting_equipment_options": [
+      {
+        "desc": "(a) Sawblade Axe, 4 Hatchets, Drifter's Pack, and 15 GP or (b) 75 GP"
+      }
+    ]
   },
   {
     "index": "bard",
     "name": "Songkeeper",
+    "starting_equipment_options": [
+      {
+        "desc": "(a) Road Leathers, 2 Shivs, Musical Instrument of your choice, Entertainer’s Pack, and 19 GP; or (b) 90 GP"
+      }
+    ],
     "spellcasting": {
       "info": [
         {
           "name": "Cantrips",
           "desc": [
-            "You know two cantrips of your choice from the Songkeeper spell list. Dancing Lights and Vicious Mockery are recommended.",
+            "You know two cantrips of your choice from the Songkeeper spell list. Drifting Lights and Cutting Insult are recommended.",
             "Whenever you gain a Songkeeper level, you can replace one of your cantrips with another cantrip of your choice from the Songkeeper spell list.",
             "When you reach Songkeeper levels 4 and 10, you learn another cantrip of your choice from the Songkeeper spell list, as shown in the Cantrips column of the Songkeeper Features table."
           ]
@@ -25,7 +35,7 @@
         {
           "name": "Prepared Spells of Level 1+",
           "desc": [
-            "You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose four level 1 spells from the Songkeeper spell list. Charm Person, Color Spray, Dissonant Whispers, and Healing Word are recommended.",
+            "You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose four level 1 spells from the Songkeeper spell list. Sway Person, Flash Burst, Bad Frequency, and Quick Patch are recommended.",
             "The number of spells on your list increases as you gain Songkeeper levels, as shown in the Prepared Spells column of the Songkeeper Features table. Whenever that number increases, choose additional spells from the Songkeeper spell list until the number of spells on your list matches the number on the table. The chosen spells must be of a level for which you have spell slots. For example, if you're a level 3 Songkeeper, your list of prepared spells can include six spells of levels 1 and 2 in any combination.",
             "If another Songkeeper feature gives you spells that you always have prepared, those spells don't count against the number of spells you can prepare with this feature, but those spells otherwise count as Songkeeper spells for you."
           ]
@@ -56,7 +66,7 @@
     "name": "Preacher",
     "starting_equipment_options": [
       {
-        "desc": "(a) Chain Shirt, Shield, Mace, Relic, Priest's Pack, and 7 GP; or (b) 110 GP"
+        "desc": "(a) Mesh Shirt, Shield, Rebar Mace, Relic, Shrine Pack, and 7 GP; or (b) 110 GP"
       }
     ],
     "spellcasting": {
@@ -64,7 +74,7 @@
         {
           "name": "Cantrips",
           "desc": [
-            "You know three cantrips of your choice from the Preacher spell list. Guidance, Sacred Flame, and Thaumaturgy are recommended.",
+            "You know three cantrips of your choice from the Preacher spell list. Steady Hand, Relic Flame, and Small Wonders are recommended.",
             "Whenever you gain a Preacher level, you can replace one of your cantrips with another cantrip of your choice from the Preacher spell list.",
             "When you reach Preacher levels 4 and 10, you can learn another cantrip of your choice from the Preacher spell list, as shown in the Cantrips column of the Preacher Features table."
           ]
@@ -78,7 +88,7 @@
         {
           "name": "Prepared Spells of Level 1+",
           "desc": [
-            "You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose four level 1 spells from the Preacher spell list. Bless, Cure Wounds, Guiding Bolt, and Shield of Faith are recommended.",
+            "You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose four level 1 spells from the Preacher spell list. Good Omen, Patch Wounds, Tracer Shot, and Faith Field are recommended.",
             "The number of spells on your list increases as you gain Preacher levels, as shown in the Prepared Spells column of the Preacher Features table. Whenever that number increases, choose additional spells from the Preacher spell list until the number of spells on your list matches the number on the table. The chosen spells must be of a level for which oyu have spell slots. For example, if you're a level 3 Preacher, your list of prepared spells can include six spells of levels 1 and 2 in any combination.",
             "If another Preacher feature gives you spells that you always have prepared, those spells don't count against the number of spells you can prepare with this feature, but those spells otherwise count as Preacher spells for you."
           ]
@@ -109,7 +119,7 @@
     "name": "Wildkin",
     "starting_equipment_options": [
       {
-        "desc": "(a) Leather Armor, Shield, Sickle, Wild Focus (Quarterstaff), Explorer's Pack, Herbalism Kit, and 9 GP; or (a) 50 GP"
+        "desc": "(a) Road Leathers, Shield, Sickle, Wild Focus (Pipe Staff), Drifter's Pack, Herbalism Kit, and 9 GP; or (a) 50 GP"
       }
     ],
     "spellcasting": {
@@ -117,7 +127,7 @@
         {
           "name": "Cantrips",
           "desc": [
-            "You know two cantrips of your choice from the Wildkin spell list. Druidcraft and Produce Flame are recommended.",
+            "You know two cantrips of your choice from the Wildkin spell list. Wildcraft and Hand Flame are recommended.",
             "Whenever you gain a Wildkin level, you can replace one of your cantrips with another cantrip of your choice from the Wildkin spell list.",
             "When you reach Wildkin levels 4 and 10, you learn another cantrip of your choice from the Wildkin spell list, as shown in the Cantrips column of the Wildkin Features table."
           ]
@@ -131,7 +141,7 @@
         {
           "name": "Prepared Spells of Level 1+",
           "desc": [
-            "You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose four level 1 spells from the Wildkin spell list. Animal Friendship, Cure Wounds, Faerie Fire, and Thunderwave are recommended.",
+            "You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose four level 1 spells from the Wildkin spell list. Beast Bond, Patch Wounds, Glow Dust, and Blast Wave are recommended.",
             "The number of spells on your list increases as you gain Wildkin levels, as shown in the Prepared Spells column of the Wildkin Features table. Whenever that number increases, choose additional spells from the Wildkin spell list until the number of spells on your list matches the number on the table. The chosen spells must be of a level for which you have spell slots. For example, if you're a level 3 Wildkin, your list of prepared spells can include six spells of levels 1 and 2 in any combination.",
             "If another Wildkin feature gives you spells that you always have prepared, those spells don't count against the number of spells you can prepare with this feature, but those spells otherwise count as Wildkin spells for you."
           ]
@@ -159,18 +169,28 @@
   },
   {
     "index": "fighter",
-    "name": "Scrapper"
+    "name": "Scrapper",
+    "starting_equipment_options": [
+      {
+        "desc": "(a) Chain-Link Mail, Girder Sword, Gear Flail, 8 Rebar Javelins, Ruin Diver's Pack, and 4 GP; (b) Riveted Leathers, Machete, Combat Knife, Compound Bow, 20 Arrows, Quiver, Ruin Diver's Pack, and 11 GP; or (c) 155 GP"
+      }
+    ]
   },
   {
     "index": "monk",
-    "name": "Striker"
+    "name": "Striker",
+    "starting_equipment_options": [
+      {
+        "desc": "(a) Pipe Spear, 5 Shivs, Artisan’s Tools or Musical Instrument chosen for the tool proficiency above, Drifter's Pack, and 11 GP; or (b) 50 GP"
+      }
+    ]
   },
   {
     "index": "paladin",
     "name": "Oathbound",
     "starting_equipment_options": [
       {
-        "desc": "(a) Chain Mail, Shield, Longsword, 6 Javelins, Relic, Priest’s Pack, and 9 GP; or (b) 150 GP"
+        "desc": "(a) Chain-Link Mail, Shield, Leaf-Spring Sword, 6 Rebar Javelins, Relic, Shrine Pack, and 9 GP; or (b) 150 GP"
       }
     ],
     "spellcasting": {
@@ -184,7 +204,7 @@
         {
           "name": "Prepared Spells of Level 1+",
           "desc": [
-            "You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose two level 1 Oathbound spells. Heroism and Searing Smite are recommended.",
+            "You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose two level 1 Oathbound spells. Steel Nerves and Burning Smite are recommended.",
             "The number of spells on your list increases as you gain Oathbound levels, as shown in the Prepared Spells column of the Oathbound Features table. Whenever that number increases, choose additional Oathbound spells until the number of spells on your list matches the number in the Oathbound Features table. The chosen spells must be of a level for which you have spell slots. For example, if you're a level 5 Oathbound, your list of prepared spells can include six Oathbound spells of level 1 or 2 in any combination.",
             "If another Oathbound feature gives you spells that you always have prepared, those spells don't count against the number of spells you can prepare with this feature, but those spells otherwise count as Oathbound spells for you."
           ]
@@ -215,7 +235,7 @@
     "name": "Tracker",
     "starting_equipment_options": [
       {
-        "desc": "(a) Studded Leather Armor, Scimitar, Shortsword, Longbow, 20 Arrows, Quiver, Wild Focus (sprig of mistletoe), Explorer's Pack, and 7 GP; or (b) 150 GP"
+        "desc": "(a) Riveted Leathers, Machete, Combat Knife, Compound Bow, 20 Arrows, Quiver, Wild Focus (sprig of mistletoe), Drifter's Pack, and 7 GP; or (b) 150 GP"
       }
     ],
     "spellcasting": {
@@ -229,7 +249,7 @@
         {
           "name": "Prepared Spells of Level 1+",
           "desc": [
-            "You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose two level 1 Tracker spells. Cure Wounds and Ensnaring Strike are recommended.",
+            "You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose two level 1 Tracker spells. Patch Wounds and Snaring Strike are recommended.",
             "The number of spells on your list increases as you gain Tracker levels, as shown in the Prepared Spells column of the Tracker Features table. Whenever that number increases, choose additional Tracker spells until the number of spells on your list matches the number in the Tracker Features table. The chosen spells must be of a level for which you have spell slots. For example, if you're a level 5 Tracker, your list of prepared spells can include six Tracker spells of level 1 or 2 in any combination.",
             "If another Tracker feature gives you spells that you always have prepared, those spells don't count against the number of spells you can prepare with this feature, but those spells otherwise count as Tracker spells for you."
           ]
@@ -257,14 +277,19 @@
   },
   {
     "index": "rogue",
-    "name": "Prowler"
+    "name": "Prowler",
+    "starting_equipment_options": [
+      {
+        "desc": "(a) Road Leathers, 2 Shivs, Combat Knife, Scrap Bow, 20 Arrows, Quiver, Looters' Tools, Burglar’s Pack, and 8 GP; (b) 100 GP"
+      }
+    ]
   },
   {
     "index": "sorcerer",
     "name": "Radborn",
     "starting_equipment_options": [
       {
-        "desc": "(a) Spear, 2 Daggers, Power Focus (crystal), Dungeoneer’s Pack, and 28 GP; or (b) 50 GP"
+        "desc": "(a) Pipe Spear, 2 Shivs, Power Focus (crystal), Ruin Diver's Pack, and 28 GP; or (b) 50 GP"
       }
     ],
     "spellcasting": {
@@ -272,7 +297,7 @@
         {
           "name": "Cantrips",
           "desc": [
-            "You know four Radborn cantrips of your choice. Light, Prestidigitation, Shocking Grasp, and Sorcerous Burst are recommended. Whenever you gain a Radborn level, you can replace one of your cantrips from this feature with another Radborn cantrip of your choice.",
+            "You know four Radborn cantrips of your choice. Light, Small Tricks, Live Wire, and Wild Burst are recommended. Whenever you gain a Radborn level, you can replace one of your cantrips from this feature with another Radborn cantrip of your choice.",
             "When you reach Radborn levels 4 and 10, you learn another Radborn cantrip of your choice, as shown in the Cantrips column of the Radborn Features table."
           ]
         },
@@ -285,7 +310,7 @@
         {
           "name": "Prepared Spells of Level 1+",
           "desc": [
-            "You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose two level 1 Radborn spells. Burning Hands and Detect Magic are recommended.",
+            "You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose two level 1 Radborn spells. Flame Spray and Sense Power are recommended.",
             "The number of spells on your list increases as you gain Radborn levels, as shown in the Prepared Spells column of the Radborn Features table. Whenever that number increases, choose additional Radborn spells until the number of spells on your list matches the number in the Radborn Features table. The chosen spells must be of a level for which you have spell slots. For example, if you're a level 3 Radborn, your list of prepared spells can include six spells of level 1 or 2 in any combination.",
             "If another Radborn feature gives you spells that you always have prepared, those spells don't count against the number of spells you can prepare with this feature, but those spells otherwise count as Radborn spells for you."
           ]
@@ -316,7 +341,7 @@
     "name": "Host",
     "starting_equipment_options": [
       {
-        "desc": "(a) Leather Armor, Sickle, 2 Daggers, Power Focus (orb), Book, Scholar’s Pack, and 15 GP; or (b) 100 GP"
+        "desc": "(a) Road Leathers, Sickle, 2 Shivs, Power Focus (orb), Book, Researcher's Pack, and 15 GP; or (b) 100 GP"
       }
     ],
     "spellcasting": {
@@ -324,7 +349,7 @@
         {
           "name": "Cantrips",
           "desc": [
-            "You know two Host cantrips of your. Eldritch Blast and Prestidigitation are recommended. Whenever you gain a Host level, you can replace one of your cantrips from this feature with another Host cantrip of your choice.",
+            "You know two Host cantrips of your. Pulse Blast and Small Tricks are recommended. Whenever you gain a Host level, you can replace one of your cantrips from this feature with another Host cantrip of your choice.",
             "When you reach Host levels 4 and 10, you learn another Host cantrip of your choice, as shown in the Cantrips column of the Host Features table."
           ]
         },
@@ -332,13 +357,13 @@
           "name": "Spell Slots",
           "desc": [
             "The Host table shows how many spell slots you have to cast your Host spells of levels 1-5. The table also shows what the level of those slots are, all of which are the same level. You regain all expended Implant Magic spell slots when you finish a Short or Long Rest.",
-            "For example, when you're a level 5 Host, you have two level 3 spell slots. To cast the level 1 spell Charm Person, you must spend one of those slots, and you cast it as a level 3 spell."
+            "For example, when you're a level 5 Host, you have two level 3 spell slots. To cast the level 1 spell Sway Person, you must spend one of those slots, and you cast it as a level 3 spell."
           ]
         },
         {
           "name": "Prepared Spells of Level 1+",
           "desc": [
-            "You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose two level 1 Host spells. Charm Person and Hex are recommended.",
+            "You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose two level 1 Host spells. Sway Person and Glitch are recommended.",
             "The number of spells on your list increases as you gain Host levels, as shown in the Prepared Spells column of the Host Features table. Whenever that number increases, choose additional Host spells until the number of spells on your list matches the number on the table. The chosen spells must be of a level no higher than what's shown in the table's Slot Level column for your level. When you reach level 6, for example, you learn a new Host spell, which can be of levels 1-3.",
             "If another Host feature gives you spells that you always have prepared, those spells don't count against the number of spells you can prepare with this feature, but those spells otherwise count as Host spells for you."
           ]
@@ -369,7 +394,7 @@
     "name": "Mutationist",
     "starting_equipment_options": [
       {
-        "desc": "(a) 2 Daggers, Power Focus (Quarterstaff), Robe, Spellbook, Scholar’s Pack, and 5 GP; or (b) 55 GP"
+        "desc": "(a) 2 Shivs, Power Focus (Pipe Staff), Duster, Spellbook, Researcher's Pack, and 5 GP; or (b) 55 GP"
       }
     ],
     "spellcasting": {
@@ -377,7 +402,7 @@
         {
           "name": "Cantrips",
           "desc": [
-            "You know three Mutationist cantrips of your choice. Light, Mage Hand, and Ray of Frost are recommended. Whenever you finish a Long Rest, you can replace one of your cantrips from this feature with another Mutationist cantrip of your choice.",
+            "You know three Mutationist cantrips of your choice. Light, Mind Hand, and Frost Ray are recommended. Whenever you finish a Long Rest, you can replace one of your cantrips from this feature with another Mutationist cantrip of your choice.",
             "When you reach Mutationist levels 4 and 10, you learn another Mutationist cantrip of your choice, as shown in the Cantrips column of the Mutationist Features table."
           ]
         },

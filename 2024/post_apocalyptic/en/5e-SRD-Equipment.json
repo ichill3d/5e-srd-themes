@@ -1,0 +1,535 @@
+[
+  {
+    "index": "acid",
+    "description": "When you take the Attack action, you can replace one of your attacks with throwing a vial of Acid, usually drained from dead batteries. Target one creature or object you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 2d6 Acid damage."
+  },
+  {
+    "index": "alchemists-fire",
+    "name": "Firebomb",
+    "description": "When you take the Attack action, you can replace one of your attacks with throwing a Firebomb, a bottle of old fuel with a lit rag. Target one creature or object you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 1d4 Fire damage and start burning (see “Rules Glossary”)."
+  },
+  {
+    "index": "alchemists-supplies",
+    "name": "Chemist's Supplies"
+  },
+  {
+    "index": "amulet",
+    "name": "Relic Pendant",
+    "description": "A Relic is a piece of the old world that survivors worship. It takes one of the forms in the Relic table and is wired or painted to channel the power behind it. A Preacher or Oathbound can use a Relic as a Spellcasting Focus.\nThe table indicates whether a Relic needs to be held, worn, or borne on fabric (such as a vest or banner) or a Shield."
+  },
+  {
+    "index": "antitoxin",
+    "description": "As a Bonus Action, you can drink a bitter vial of Antitoxin to gain Advantage on saving throws to avoid or end the Poisoned condition for 1 hour."
+  },
+  {
+    "index": "backpack",
+    "description": "A Backpack holds up to 30 pounds within 1 cubic foot. It can also serve as a saddlebag on a pack animal."
+  },
+  {
+    "index": "ball-bearings",
+    "description": "As a Utilize action, you can spill Ball Bearings, picked from old engines, from their pouch. They spread to cover a level, 10-foot-square area within 10 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 10 Dexterity saving throw or have the Prone condition. It takes 10 minutes to recover the Ball Bearings."
+  },
+  {
+    "index": "barrel",
+    "description": "A rusty but sound Barrel holds up to 40 gallons of liquid or up to 4 cubic feet of dry goods."
+  },
+  {
+    "index": "basket",
+    "description": "A Basket woven from stripped wire holds up to 40 pounds within 2 cubic feet."
+  },
+  {
+    "index": "battleaxe",
+    "name": "Firehouse Axe"
+  },
+  {
+    "index": "bedroll",
+    "description": "A padded Bedroll sleeps one Small or Medium creature. While in a Bedroll, you automatically succeed on saving throws against extreme cold (see “Gameplay Toolbox”)."
+  },
+  {
+    "index": "block-and-tackle",
+    "description": "A Block and Tackle, a salvager's best friend, allows you to hoist up to four times the weight you can normally lift."
+  },
+  {
+    "index": "book",
+    "description": "A Book is a rare survivor of the old world or a newer copy by hand. It contains fiction or nonfiction. If you consult an accurate nonfiction Book about its topic, you gain a +5 bonus to Intelligence (Arcana, History, Nature, or Religion) checks you make about that topic."
+  },
+  {
+    "index": "bolts",
+    "name": "Slugs"
+  },
+  {
+    "index": "bottle-glass",
+    "description": "An unbroken Glass Bottle holds up to 1 1/2 pints."
+  },
+  {
+    "index": "breastplate",
+    "name": "Scrap Breastplate"
+  },
+  {
+    "index": "bucket",
+    "description": "A dented Bucket holds up to half a cubic foot of contents."
+  },
+  {
+    "index": "bullets-firearm",
+    "name": "Cartridges"
+  },
+  {
+    "index": "bullets-sling",
+    "name": "Steel Shot"
+  },
+  {
+    "index": "burglars-pack",
+    "description": "A Burglar's Pack contains the following items: Backpack, Ball Bearings, Bell, 10 Candles, Crowbar, Hooded Lantern, 7 flasks of Oil, 5 days of Rations, Rope, Tinderbox, and Canteen."
+  },
+  {
+    "index": "caltrops",
+    "description": "As a Utilize action, you can spread Caltrops, twisted from old nails, from their bag to cover a 5-foot-square area within 5 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 15 Dexterity saving throw or take 1 Piercing damage and have its Speed reduced to 0 until the start of its next turn. It takes 10 minutes to recover the Caltrops."
+  },
+  {
+    "index": "candle",
+    "description": "For 1 hour, a lit Candle of rendered fat sheds Bright Light in a 5-foot radius and Dim Light for an additional 5 feet."
+  },
+  {
+    "index": "case-crossbow-bolt",
+    "name": "Slug Case",
+    "description": "A Slug Case keeps out dust and holds up to 20 Slugs."
+  },
+  {
+    "index": "case-map-or-scroll",
+    "name": "Document Tube",
+    "description": "A Document Tube is a capped length of pipe. It holds up to 10 sheets of paper or 5 sheets of salvaged paper."
+  },
+  {
+    "index": "chain-mail",
+    "name": "Chain-Link Mail"
+  },
+  {
+    "index": "chain-shirt",
+    "name": "Mesh Shirt"
+  },
+  {
+    "index": "chest",
+    "description": "A Chest, often an old-world locker, holds up to 12 cubic feet of contents."
+  },
+  {
+    "index": "climbers-kit",
+    "description": "A Climber's Kit includes boot tips, gloves, pitons, and a harness cut from old seat belts. As a Utilize action, you can use the Climber's Kit to anchor yourself; when you do, you can't fall more than 25 feet from the anchor point, and you can't move more than 25 feet from there without undoing the anchor as a Bonus Action."
+  },
+  {
+    "index": "clothes-fine",
+    "description": "Fine Clothes are unfaded old-world garments or expert copies of them, clean and free of patches. Some events and locations admit only people wearing these clothes."
+  },
+  {
+    "index": "clothes-travelers",
+    "description": "Traveler's Clothes are tough, much-patched garments designed for dust, rain, and long roads."
+  },
+  {
+    "index": "club",
+    "name": "Lead Pipe"
+  },
+  {
+    "index": "component-pouch",
+    "name": "Parts Pouch",
+    "description": "A Parts Pouch is watertight, cut from an inner tube, and filled with compartments that hold all the free Material components of your spells."
+  },
+  {
+    "index": "crystal",
+    "name": "Rad Crystal"
+  },
+  {
+    "index": "dagger",
+    "name": "Shiv"
+  },
+  {
+    "index": "dart",
+    "name": "Spike Dart"
+  },
+  {
+    "index": "diplomat-pack",
+    "name": "Envoy's Pack",
+    "description": "An Envoy's Pack contains the following items: Chest, Fine Clothes, Ink, 5 Ink Pens, Lamp, 2 Document Tubes, 4 flasks of Oil, 5 sheets of Paper, 5 sheets of Salvaged Paper, Perfume, and Tinderbox."
+  },
+  {
+    "index": "dragonchess",
+    "name": "Scrap Chess"
+  },
+  {
+    "index": "dungeoneer-pack",
+    "name": "Ruin Diver's Pack",
+    "description": "A Ruin Diver's Pack contains the following items: Backpack, Caltrops, Crowbar, 2 flasks of Oil, 10 days of Rations, Rope, Tinderbox, 10 Torches, and Canteen."
+  },
+  {
+    "index": "emblem",
+    "name": "Relic Badge",
+    "description": "A Relic is a piece of the old world that survivors worship. It takes one of the forms in the Relic table and is wired or painted to channel the power behind it. A Preacher or Oathbound can use a Relic as a Spellcasting Focus.\nThe table indicates whether a Relic needs to be held, worn, or borne on fabric (such as a vest or banner) or a Shield."
+  },
+  {
+    "index": "entertainers-pack",
+    "description": "An Entertainer’s Pack contains the following items: Backpack, Bedroll, Bell, Bullseye Lantern, 3 Costumes, Mirror, 8 flasks of Oil, 9 days of Rations, Tinderbox, and Canteen."
+  },
+  {
+    "index": "explorers-pack",
+    "name": "Drifter's Pack",
+    "description": "A Drifter's Pack contains the following items: Backpack, Bedroll, 2 flasks of Oil, 10 days of Rations, Rope, Tinderbox, 10 Torches, and Canteen."
+  },
+  {
+    "index": "flail",
+    "name": "Gear Flail"
+  },
+  {
+    "index": "glaive",
+    "name": "Mower Glaive"
+  },
+  {
+    "index": "greataxe",
+    "name": "Sawblade Axe"
+  },
+  {
+    "index": "greatclub",
+    "name": "Signpost Club"
+  },
+  {
+    "index": "greatsword",
+    "name": "Girder Sword"
+  },
+  {
+    "index": "halberd",
+    "name": "Sign Halberd"
+  },
+  {
+    "index": "half-plate-armor",
+    "name": "Partial Riot Gear"
+  },
+  {
+    "index": "hand-crossbow",
+    "name": "Zip Gun"
+  },
+  {
+    "index": "handaxe",
+    "name": "Hatchet"
+  },
+  {
+    "index": "healers-kit",
+    "name": "Medkit",
+    "description": "A Medkit holds boiled bandages, needles, and expired medicine, and it has ten uses. As a Utilize action, you can expend one of its uses to stabilize an Unconscious creature that has 0 Hit Points without needing to make a Wisdom (Medicine) check."
+  },
+  {
+    "index": "heavy-crossbow",
+    "name": "Long Rifle"
+  },
+  {
+    "index": "hide-armor",
+    "name": "Mutant Hide"
+  },
+  {
+    "index": "holy-water",
+    "name": "Glow Water",
+    "description": "When you take the Attack action, you can replace one of your attacks with throwing a flask of Glow Water, drawn from beside a shrine's humming core. Target one creature you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 2d8 Radiant damage if it is a Fiend or an Undead."
+  },
+  {
+    "index": "hunting-trap",
+    "description": "As a Utilize action, you can set a Hunting Trap, which is a scrap-built sawtooth steel ring that snaps shut when a creature steps on a pressure plate in the center. The trap is affixed by a heavy chain to an immobile object, such as a wreck or a spike driven into the ground. A creature that steps on the plate must succeed on a DC 13 Dexterity saving throw or take 1d4 Piercing damage and have its Speed reduced to 0 until the start of its next turn. Thereafter, until the creature breaks free of the trap, its movement is limited by the length of the chain (typically 3 feet). A creature can use its action to make a DC 13 Strength (Athletics) check, freeing itself or another creature within its reach on a success. Each failed check deals 1 Piercing damage to the trapped creature."
+  },
+  {
+    "index": "ink",
+    "description": "Ink, mixed from soot and oil, comes in a 1-ounce bottle, which provides enough ink to write about 500 pages."
+  },
+  {
+    "index": "javelin",
+    "name": "Rebar Javelin"
+  },
+  {
+    "index": "jug",
+    "description": "A plastic Jug holds up to 1 gallon."
+  },
+  {
+    "index": "ladder",
+    "description": "A Ladder is 10 feet tall. You must climb to move up or down it."
+  },
+  {
+    "index": "lamp",
+    "description": "A Lamp burns Oil as fuel to cast Bright Light in a 15-foot radius and Dim Light for an additional 30 feet."
+  },
+  {
+    "index": "lance",
+    "name": "Rider's Lance"
+  },
+  {
+    "index": "leather-armor",
+    "name": "Road Leathers"
+  },
+  {
+    "index": "light-crossbow",
+    "name": "Scrap Rifle"
+  },
+  {
+    "index": "light-hammer",
+    "name": "Claw Hammer"
+  },
+  {
+    "index": "lock",
+    "description": "A Lock comes with a key. Without the key, a creature can use Looters' Tools to pick this Lock with a successful DC 15 Dexterity (Sleight of Hand) check."
+  },
+  {
+    "index": "longbow",
+    "name": "Compound Bow"
+  },
+  {
+    "index": "longsword",
+    "name": "Leaf-Spring Sword"
+  },
+  {
+    "index": "lute",
+    "name": "Box Guitar"
+  },
+  {
+    "index": "lyre",
+    "name": "Wire Harp"
+  },
+  {
+    "index": "mace",
+    "name": "Rebar Mace"
+  },
+  {
+    "index": "manacles",
+    "name": "Handcuffs",
+    "description": "As a Utilize action, you can use Handcuffs to bind an unwilling Small or Medium creature within 5 feet of yourself that has the Grappled, Incapacitated, or Restrained condition if you succeed on a DC 13 Dexterity (Sleight of Hand) check. While bound, a creature has Disadvantage on attack rolls, and the creature is Restrained if the Handcuffs are attached to a chain or hook that is fixed in place. Escaping the Handcuffs requires a successful DC 20 Dexterity (Sleight of Hand) check as an action. Bursting them requires a successful DC 25 Strength (Athletics) check as an action.\nEach set of Handcuffs comes with a key. Without the key, a creature can use Looters' Tools to pick the Handcuffs' lock with a successful DC 15 Dexterity (Sleight of Hand) check."
+  },
+  {
+    "index": "map",
+    "description": "Old-world maps show roads that are long gone. If you consult an accurate Map, you gain a +5 bonus to Wisdom (Survival) checks you make to find your way in the place represented on it."
+  },
+  {
+    "index": "mirror",
+    "description": "A handheld steel Mirror, cut from old chrome, is useful for personal cosmetics but also for peeking around corners and reflecting light as a signal."
+  },
+  {
+    "index": "maul",
+    "name": "Sledgehammer"
+  },
+  {
+    "index": "morningstar",
+    "name": "Nail Bat"
+  },
+  {
+    "index": "musket",
+    "name": "Old-World Rifle"
+  },
+  {
+    "index": "oil",
+    "description": "Oil is filtered from old tanks and engines. You can douse a creature, object, or space with Oil or use it as fuel, as detailed below.\n**Dousing a Creature or an Object.** When you take the Attack action, you can replace one of your attacks with throwing an Oil flask. Target one creature or object within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or be covered in oil. If the target takes Fire damage before the oil dries (after 1 minute), the target takes an extra 5 Fire damage from burning oil.\n**Dousing a Space.** You can take the Utilize action to pour an Oil flask on level ground to cover a 5-foot-square area within 5 feet of yourself. If lit, the oil burns until the end of the turn 2 rounds from when the oil was lit (or 12 seconds) and deals 5 Fire damage to any creature that enters the area or ends its turn there. A creature can take this damage only once per turn.\n**Fuel.**  Oil serves as fuel for Lamps and Lanterns. Once lit, a flask of Oil burns for 6 hours in a Lamp or Lantern. That duration doesn't need to be consecutive; you can extinguish the burning Oil (as a Utilize action) and rekindle it again until it has burned for a total of 6 hours."
+  },
+  {
+    "index": "orb",
+    "name": "Glass Core"
+  },
+  {
+    "index": "padded-armor",
+    "name": "Quilted Jacket"
+  },
+  {
+    "index": "pan-flute",
+    "name": "Pipe Flute"
+  },
+  {
+    "index": "paper",
+    "description": "One sheet of rough new Paper can hold about 250 handwritten words."
+  },
+  {
+    "index": "parchment",
+    "name": "Salvaged Paper",
+    "description": "One sheet of Salvaged Paper, with faded old-world print on the back, can hold about 250 handwritten words."
+  },
+  {
+    "index": "perfume",
+    "description": "Perfume from before the collapse still smells of flowers nobody grows. It comes in a 4-ounce vial. For 1 hour after applying Perfume to yourself, you have Advantage on Charisma (Persuasion) checks made to influence an Indifferent Humanoid within 5 feet of yourself."
+  },
+  {
+    "index": "pike",
+    "name": "Rebar Pike"
+  },
+  {
+    "index": "pistol",
+    "name": "Old-World Pistol"
+  },
+  {
+    "index": "plate-armor",
+    "name": "Full Riot Gear"
+  },
+  {
+    "index": "potion-of-healing",
+    "name": "Healing Brew",
+    "description": "This home-brewed chem is a magic item. As a Bonus Action, you can drink it or administer it to another creature within 5 feet of yourself. The creature that drinks the magical rust-red fluid in this vial regains 2d4 + 2 Hit Points."
+  },
+  {
+    "index": "priests-pack",
+    "name": "Shrine Pack",
+    "description": "A Shrine Pack contains the following items: Backpack, Blanket, Glow Water, Lamp, 7 days of Rations, Duster, and Tinderbox."
+  },
+  {
+    "index": "quarterstaff",
+    "name": "Pipe Staff"
+  },
+  {
+    "index": "ram-portable",
+    "description": "You can use a Portable Ram, a capped steel pipe with handles, to break down doors. When doing so, you gain a +4 bonus to the Strength check. One other character can help you use the ram, giving you Advantage on this check."
+  },
+  {
+    "index": "rapier",
+    "name": "Antenna Blade"
+  },
+  {
+    "index": "rations",
+    "description": "Rations consist of travel-ready food, including jerky, dried roots, hardtack, and the odd sealed can. See \"Malnutrition\" in \"Rules Glossary\" for the risks of not eating."
+  },
+  {
+    "index": "reliquary",
+    "name": "Relic Case",
+    "description": "A Relic is a piece of the old world that survivors worship. It takes one of the forms in the Relic table and is wired or painted to channel the power behind it. A Preacher or Oathbound can use a Relic as a Spellcasting Focus.\nThe table indicates whether a Relic needs to be held, worn, or borne on fabric (such as a vest or banner) or a Shield."
+  },
+  {
+    "index": "ring-mail",
+    "name": "Tire Mail"
+  },
+  {
+    "index": "robe",
+    "name": "Duster",
+    "description": "A Duster is a long coat that keeps off ash and dust, and it has vocational or ceremonial significance. Some events and locations admit only people wearing a Duster bearing certain colors or symbols."
+  },
+  {
+    "index": "rod",
+    "name": "Control Rod"
+  },
+  {
+    "index": "scale-mail",
+    "name": "License-Plate Mail"
+  },
+  {
+    "index": "scholars-pack",
+    "name": "Researcher's Pack",
+    "description": "A Researcher's Pack contains the following items: Backpack, Book, Ink, Ink Pen, Lamp, 10 flasks of Oil, 10 sheets of Salvaged Paper, and Tinderbox."
+  },
+  {
+    "index": "scimitar",
+    "name": "Machete"
+  },
+  {
+    "index": "shawm",
+    "name": "Pipe Horn"
+  },
+  {
+    "index": "shortbow",
+    "name": "Scrap Bow"
+  },
+  {
+    "index": "shortsword",
+    "name": "Combat Knife"
+  },
+  {
+    "index": "shovel",
+    "description": "Working for 1 hour, you can use a Shovel to dig a hole that is 5 feet on each side in soil, ash, or similar material."
+  },
+  {
+    "index": "spear",
+    "name": "Pipe Spear"
+  },
+  {
+    "index": "spellbook",
+    "description": "Essential for Mutationists, a spellbook is a battered, taped-up logbook with 100 blank pages suitable for recording spells."
+  },
+  {
+    "index": "spell-scroll-cantrip",
+    "name": "Spell Printout, Cantrip",
+    "description": "A *Spell Printout* (Cantrip) or *Spell Printout* (Level 1) is a magic item, an old-world printout that bears the words of a cantrip or level 1 spell, respectively, determined by the printout's creator. If the spell is on your class's spell list, you can read the printout and cast the spell using its normal casting time and without providing any Material components.\nIf the spell requires a saving throw or an attack roll, the spell save DC is 13, and the attack bonus is +5. The printout crumbles to ash when the casting is completed."
+  },
+  {
+    "index": "spell-scroll-level-1",
+    "name": "Spell Printout, Level 1",
+    "description": "A *Spell Printout* (Cantrip) or *Spell Printout* (Level 1) is a magic item, an old-world printout that bears the words of a cantrip or level 1 spell, respectively, determined by the printout's creator. If the spell is on your class's spell list, you can read the printout and cast the spell using its normal casting time and without providing any Material components.\nIf the spell requires a saving throw or an attack roll, the spell save DC is 13, and the attack bonus is +5. The printout crumbles to ash when the casting is completed."
+  },
+  {
+    "index": "spikes-iron",
+    "description": "Iron Spikes come in bundles of ten. As a Utilize action, you can use a blunt object, such as a Claw Hammer, to hammer a spike into wood, earth, or a similar material. You can do so to jam a door shut or to then tie a Rope or Chain to the Spike."
+  },
+  {
+    "index": "splint-armor",
+    "name": "Slat Armor"
+  },
+  {
+    "index": "sprig-of-mistletoe",
+    "name": "Mutant Sprig"
+  },
+  {
+    "index": "spyglass",
+    "description": "Objects viewed through a Spyglass, built from salvaged lenses, are magnified to twice their size."
+  },
+  {
+    "index": "staff",
+    "name": "Conduit Staff"
+  },
+  {
+    "index": "string",
+    "description": "String, often stripped wire, is 10 feet long. You can tie a knot in it as a Utilize action."
+  },
+  {
+    "index": "studded-leather-armor",
+    "name": "Riveted Leathers"
+  },
+  {
+    "index": "tent",
+    "description": "A Tent of patched tarp sleeps up to two Small or Medium creatures."
+  },
+  {
+    "index": "thieves-tools",
+    "name": "Looters' Tools"
+  },
+  {
+    "index": "three-dragon-ante",
+    "name": "Three-Rat Ante"
+  },
+  {
+    "index": "tinderbox",
+    "description": "A Tinderbox is a small container holding flint, fire steel, and tinder (usually rag soaked in light oil) used to kindle a fire. Using it to light a Candle, Lamp, Lantern, or Torch—or anything else with exposed fuel—takes a Bonus Action. Lighting any other fire takes 1 minute."
+  },
+  {
+    "index": "torch",
+    "description": "A Torch of rags and tar burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee weapon. On a hit, the target takes 1 Fire damage."
+  },
+  {
+    "index": "trident",
+    "name": "Pitchfork"
+  },
+  {
+    "index": "vial",
+    "description": "A stoppered Vial holds up to 4 ounces."
+  },
+  {
+    "index": "viol",
+    "name": "Fiddle"
+  },
+  {
+    "index": "wand",
+    "name": "Spark Wand"
+  },
+  {
+    "index": "warhammer",
+    "name": "Rail Hammer"
+  },
+  {
+    "index": "war-pick",
+    "name": "Pickaxe"
+  },
+  {
+    "index": "waterskin",
+    "name": "Canteen",
+    "description": "A Canteen holds up to 4 pints, and clean water is worth more than most cargo. If you don't drink sufficient water, you risk dehydration (see “Rules Glossary”)."
+  },
+  {
+    "index": "whip",
+    "name": "Cable Whip"
+  },
+  {
+    "index": "yew-wand",
+    "name": "Twisted Branch"
+  }
+]

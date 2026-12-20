@@ -1,0 +1,62 @@
+[
+  {
+    "index": "longswords",
+    "name": "Leaf-Spring Swords"
+  },
+  {
+    "index": "rapiers",
+    "name": "Antenna Blades"
+  },
+  {
+    "index": "scimitars",
+    "name": "Machetes"
+  },
+  {
+    "index": "shortswords",
+    "name": "Combat Knives"
+  },
+  {
+    "index": "whips",
+    "name": "Cable Whips"
+  },
+  {
+    "index": "hand-crossbows",
+    "name": "Zip Guns"
+  },
+  {
+    "index": "alchemists-supplies",
+    "name": "Chemist's Supplies"
+  },
+  {
+    "index": "tool-dragonchess",
+    "name": "Tool: Scrap Chess"
+  },
+  {
+    "index": "tool-thieves-tools",
+    "name": "Tool: Looters' Tools"
+  },
+  {
+    "index": "tool-three-dragon-ante",
+    "name": "Tool: Three-Rat Ante"
+  },
+  {
+    "index": "lute",
+    "name": "Box Guitar"
+  },
+  {
+    "index": "lyre",
+    "name": "Wire Harp"
+  },
+  {
+    "index": "pan-flute",
+    "name": "Pipe Flute"
+  },
+  {
+    "index": "shawm",
+    "name": "Pipe Horn"
+  },
+  {
+    "index": "viol",
+    "name": "Fiddle"
+  }
+]

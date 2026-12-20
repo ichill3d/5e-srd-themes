@@ -106,7 +106,7 @@ Path: `2024/<key>/en/5e-SRD-<Name>.json`, with the same file name as in `source/
 - Use the glossary name for every record you mention, exactly as written there.
 - No terms, names or places from published games, books or films.
 
-**Words with two meanings.** Darkness, Darkvision, Light, Resistance and Slow are spells *and* locked terms. Darkness and Versatile are also traits, and Acid is also an item. The record may be renamed, but the rules term stays: the Light spell changes, the Light weapon property doesn't. Read the sentence before replacing a name.
+**Words with two meanings.** Darkness, Darkvision, Light, Resistance and Slow are spells *and* locked terms. Darkness and Versatile are also traits, and Acid is also an item. Celestial is a language *and* a creature type. The record may be renamed, but the rules term stays: the Light spell changes, the Light weapon property doesn't. Read the sentence before replacing a name.
 
 ## Checklist for each file
 

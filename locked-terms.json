@@ -3,7 +3,7 @@
   "fields": ["index", "url", "image", "type", "option_type", "option_set_type", "success_type", "attack_type", "unit", "size", "range", "duration", "casting_time", "components", "material", "rarity", "attunement", "prerequisites", "prerequisite_options", "don_time", "doff_time", "cost", "alignment", "senses", "speed", "hit_dice"],
   "name_prefixes": ["Skill: ", "Saving Throw: "],
   "fixed_names": ["Multiattack", "Spellcasting", "Legendary Resistance", "Magic Resistance", "Attack", "Ability Score Improvement", "Extra Attack", "Weapon Mastery", "Expertise"],
-  "names_without_record": ["Focus Points", "Focus Point", "Sorcery Points", "Sorcery Point", "Flurry of Blows", "Patient Defense", "Step of the Wind", "Divine Spark", "Turn Undead", "Divine Sense", "Divine Strike", "Potent Spellcasting", "Primal Strike", "Metamagic", "Protector", "Thaumaturge", "Magician", "Warden", "Blessed Warrior", "Druidic Warrior"],
+  "names_without_record": ["Focus Points", "Focus Point", "Sorcery Points", "Sorcery Point", "Flurry of Blows", "Patient Defense", "Step of the Wind", "Divine Spark", "Turn Undead", "Divine Sense", "Divine Strike", "Potent Spellcasting", "Primal Strike", "Metamagic", "Protector", "Thaumaturge", "Magician", "Warden", "Blessed Warrior", "Druidic Warrior", "Character Creation"],
   "abilities": ["Strength", "Dexterity", "Constitution", "Intelligence", "Wisdom", "Charisma"],
   "ability_codes": ["STR", "DEX", "CON", "INT", "WIS", "CHA"],
   "skills": ["Acrobatics", "Animal Handling", "Arcana", "Athletics", "Deception", "History", "Insight", "Intimidation", "Investigation", "Medicine", "Nature", "Perception", "Performance", "Persuasion", "Religion", "Sleight of Hand", "Stealth", "Survival"],

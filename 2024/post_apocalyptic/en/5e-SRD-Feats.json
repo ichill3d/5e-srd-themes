@@ -10,7 +10,8 @@
   },
   {
     "index": "boon-of-dimensional-travel",
-    "name": "Boon of Broken Space"
+    "name": "Boon of Broken Space",
+    "description": "You gain the following benefits.\n**Ability Score Increase.** Increase one ability score of your choice by 1, to a maximum of 30.\n**Flicker Steps.** Immediately after you take the Attack action or the Magic action, you can teleport up to 30 feet to an unoccupied space you can see."
   },
   {
     "index": "boon-of-the-night-spirit",
