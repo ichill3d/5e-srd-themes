@@ -1,0 +1,54 @@
+{
+  "key": "scifi",
+  "label": "Sci-Fi",
+  "version": 1,
+  "langs": ["en"],
+  "description": "Humanity and its offshoots live on stations, mining rocks and half-settled worlds at the edge of charted space. Ships are old, patched and always short of something. Far older machines drift in the dark, and nobody knows who built them. Crews take risky work in derelicts, labs and alien hives because it pays.",
+  "tone": "Worn, practical space exploration. Serious, not comedic.",
+  "naming": {
+    "style": "Plain technical words a ship's crew would use. One or two words. No invented syllables, no serial numbers.",
+    "good": ["Hull Field", "Plasma Burst"],
+    "bad": ["Xyr'thal Beam", "Hyper Quantum Mega Blaster"]
+  },
+  "magic_is": "nanotech and energy fields run from implants",
+  "power_sources": {
+    "wizard": "writes and compiles nanotech routines, kept in a personal archive",
+    "sorcerer": "born with nanotech already woven into the body",
+    "bard": "tuned signals that work on nerves and crowds",
+    "cleric_paladin": "a link to an ancient machine intelligence, earned through devotion",
+    "druid_ranger": "living biotech and bonds with alien ecosystems",
+    "warlock": "an implant from an unknown machine that wants something back",
+    "monk": "a nervous system rebuilt through training and fine implants"
+  },
+  "magic_schools": {
+    "abjuration": "shield fields and countermeasures",
+    "conjuration": "rapid fabrication and short-range spatial jumps",
+    "divination": "deep scans, data recovery and prediction models",
+    "enchantment": "neural signals that steer mood and will",
+    "evocation": "plasma, arcs and raw reactor energy",
+    "illusion": "holograms and false sensor data",
+    "necromancy": "nanites that drain living cells or drive dead bodies",
+    "transmutation": "matter rebuilt by nanites"
+  },
+  "gods_are": "ancient machine intelligences",
+  "species": "Human lineages altered for hard worlds, and a few alien peoples who share the stations.",
+  "weapons": "vibroblades and coilguns",
+  "items": {
+    "armor": "pressure suits, hull plating and woven composites",
+    "potions": "stims and medical gels",
+    "scrolls": "data shards that burn out after one use",
+    "wondrous": "prototypes and recovered alien devices"
+  },
+  "creatures": {
+    "undead": "corpses kept moving by runaway nanites",
+    "fiends": "hostile intelligences from beyond charted space",
+    "dragons": "vast spacefaring predators older than any colony"
+  },
+  "damage_looks": {
+    "radiant": "coherent light and hard radiation",
+    "necrotic": "nanites breaking down living tissue",
+    "force": "a focused gravity pulse"
+  },
+  "rename_classes": true,
+  "avoid": ["Star Wars or Star Trek terms", "jokes", "real brand names"]
+}

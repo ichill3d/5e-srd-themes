@@ -1,0 +1,21 @@
+{
+  "files": ["5e-SRD-Ability-Scores.json", "5e-SRD-Alignments.json", "5e-SRD-Conditions.json", "5e-SRD-Damage-Types.json", "5e-SRD-Skills.json", "5e-SRD-Weapon-Mastery-Properties.json", "5e-SRD-Weapon-Properties.json"],
+  "fields": ["index", "url", "image", "type", "option_type", "option_set_type", "success_type", "attack_type", "unit", "size", "range", "duration", "casting_time", "components", "material", "rarity", "attunement", "prerequisites", "prerequisite_options", "don_time", "doff_time", "cost", "alignment", "senses", "speed", "hit_dice"],
+  "name_prefixes": ["Skill: ", "Saving Throw: "],
+  "fixed_names": ["Multiattack", "Spellcasting", "Legendary Resistance", "Magic Resistance", "Attack", "Ability Score Improvement", "Extra Attack", "Weapon Mastery", "Expertise"],
+  "names_without_record": ["Focus Points", "Focus Point", "Sorcery Points", "Sorcery Point", "Flurry of Blows", "Patient Defense", "Step of the Wind", "Divine Spark", "Turn Undead", "Divine Sense", "Divine Strike", "Potent Spellcasting", "Primal Strike", "Metamagic", "Protector", "Thaumaturge", "Magician", "Warden", "Blessed Warrior", "Druidic Warrior"],
+  "abilities": ["Strength", "Dexterity", "Constitution", "Intelligence", "Wisdom", "Charisma"],
+  "ability_codes": ["STR", "DEX", "CON", "INT", "WIS", "CHA"],
+  "skills": ["Acrobatics", "Animal Handling", "Arcana", "Athletics", "Deception", "History", "Insight", "Intimidation", "Investigation", "Medicine", "Nature", "Perception", "Performance", "Persuasion", "Religion", "Sleight of Hand", "Stealth", "Survival"],
+  "conditions": ["Blinded", "Charmed", "Deafened", "Exhaustion", "Frightened", "Grappled", "Incapacitated", "Invisible", "Paralyzed", "Petrified", "Poisoned", "Prone", "Restrained", "Stunned", "Unconscious"],
+  "damage_types": ["Acid", "Bludgeoning", "Cold", "Fire", "Force", "Lightning", "Necrotic", "Piercing", "Poison", "Psychic", "Radiant", "Slashing", "Thunder"],
+  "alignments": ["Lawful Good", "Neutral Good", "Chaotic Good", "Lawful Neutral", "Neutral", "Chaotic Neutral", "Lawful Evil", "Neutral Evil", "Chaotic Evil", "Unaligned"],
+  "weapon_properties": ["Ammunition", "Finesse", "Heavy", "Light", "Loading", "Range", "Reach", "Thrown", "Two-Handed", "Versatile"],
+  "weapon_masteries": ["Cleave", "Graze", "Nick", "Push", "Sap", "Slow", "Topple", "Vex"],
+  "actions": ["Attack", "Dash", "Disengage", "Dodge", "Help", "Hide", "Influence", "Magic", "Ready", "Search", "Study", "Utilize"],
+  "creature_types": ["Aberration", "Beast", "Celestial", "Construct", "Dragon", "Elemental", "Fey", "Fiend", "Giant", "Humanoid", "Monstrosity", "Ooze", "Plant", "Undead"],
+  "sizes": ["Tiny", "Small", "Medium", "Large", "Huge", "Gargantuan"],
+  "areas": ["Cone", "Cube", "Cylinder", "Emanation", "Line", "Sphere"],
+  "rarities": ["Common", "Uncommon", "Rare", "Very Rare", "Legendary", "Artifact", "Rarity Varies"],
+  "game_terms": ["Action", "Bonus Action", "Reaction", "Armor Class", "AC", "Hit Points", "Temporary Hit Points", "Hit Point Dice", "Bloodied", "saving throw", "Death Saving Throw", "ability check", "attack roll", "damage roll", "D20 Test", "DC", "Initiative", "Advantage", "Disadvantage", "Proficiency Bonus", "proficiency", "Critical Hit", "Heroic Inspiration", "Short Rest", "Long Rest", "spell slot", "spell save DC", "spell attack", "Spellcasting Focus", "Concentration", "cantrip", "Ritual", "Verbal", "Somatic", "Material", "Attunement", "Opportunity Attack", "Unarmed Strike", "Half Cover", "Three-Quarters Cover", "Total Cover", "Difficult Terrain", "Bright Light", "Dim Light", "Darkness", "Heavily Obscured", "Lightly Obscured", "Blindsight", "Darkvision", "Tremorsense", "Truesight", "Speed", "Fly Speed", "Swim Speed", "Climb Speed", "Burrow Speed", "Resistance", "Immunity", "Vulnerability", "Challenge Rating", "Passive Perception", "stat block", "Friendly", "Indifferent", "Hostile", "GM"]
+}

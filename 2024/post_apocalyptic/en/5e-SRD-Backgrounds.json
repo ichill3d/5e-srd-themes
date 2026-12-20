@@ -1,0 +1,29 @@
+[
+  {
+    "index": "acolyte",
+    "name": "Shrine Hand",
+    "feat": {
+      "note": "Preacher"
+    },
+    "equipment_options": [
+      {
+        "desc": "Choose A or B: (A) Calligrapher's Supplies, Book (prayers), Relic, Parchment (10 sheets), Robe, 8 GP; or (B) 50 GP"
+      }
+    ]
+  },
+  {
+    "index": "criminal",
+    "name": "Outlaw"
+  },
+  {
+    "index": "sage",
+    "name": "Archivist",
+    "feat": {
+      "note": "Mutationist"
+    }
+  },
+  {
+    "index": "soldier",
+    "name": "Wall Guard"
+  }
+]

@@ -1,0 +1,148 @@
+[
+  {
+    "index": "draconic-breath-weapon-acid",
+    "description": "When you take the Attack action on your turn, you can replace one of your attacks with a blast of mutant breath in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in that area must make a Dexterity saving throw (DC 8 plus your Constitution modifier and Proficiency Bonus). On a failed save, a creature takes 1d10 acid damage. On a successful save, a creature takes half as much damage. This damage increases by 1d10 when you reach character levels 5 (2d10), 11 (3d10), and 17 (4d10).\nYou can use this Breath Weapon a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest."
+  },
+  {
+    "index": "draconic-breath-weapon-cold",
+    "description": "When you take the Attack action on your turn, you can replace one of your attacks with a blast of mutant breath in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in that area must make a Dexterity saving throw (DC 8 plus your Constitution modifier and Proficiency Bonus). On a failed save, a creature takes 1d10 cold damage. On a successful save, a creature takes half as much damage. This damage increases by 1d10 when you reach character levels 5 (2d10), 11 (3d10), and 17 (4d10).\nYou can use this Breath Weapon a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest."
+  },
+  {
+    "index": "draconic-breath-weapon-fire",
+    "description": "When you take the Attack action on your turn, you can replace one of your attacks with a blast of mutant breath in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in that area must make a Dexterity saving throw (DC 8 plus your Constitution modifier and Proficiency Bonus). On a failed save, a creature takes 1d10 fire damage. On a successful save, a creature takes half as much damage. This damage increases by 1d10 when you reach character levels 5 (2d10), 11 (3d10), and 17 (4d10).\nYou can use this Breath Weapon a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest."
+  },
+  {
+    "index": "draconic-breath-weapon-lightning",
+    "description": "When you take the Attack action on your turn, you can replace one of your attacks with a blast of mutant breath in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in that area must make a Dexterity saving throw (DC 8 plus your Constitution modifier and Proficiency Bonus). On a failed save, a creature takes 1d10 lightning damage. On a successful save, a creature takes half as much damage. This damage increases by 1d10 when you reach character levels 5 (2d10), 11 (3d10), and 17 (4d10).\nYou can use this Breath Weapon a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest."
+  },
+  {
+    "index": "draconic-breath-weapon-poison",
+    "description": "When you take the Attack action on your turn, you can replace one of your attacks with a blast of mutant breath in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in that area must make a Dexterity saving throw (DC 8 plus your Constitution modifier and Proficiency Bonus). On a failed save, a creature takes 1d10 poison damage. On a successful save, a creature takes half as much damage. This damage increases by 1d10 when you reach character levels 5 (2d10), 11 (3d10), and 17 (4d10).\nYou can use this Breath Weapon a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest."
+  },
+  {
+    "index": "draconic-damage-resistance-acid",
+    "description": "You have Resistance to acid damage, as determined by your Apex Ancestry trait."
+  },
+  {
+    "index": "draconic-damage-resistance-cold",
+    "description": "You have Resistance to cold damage, as determined by your Apex Ancestry trait."
+  },
+  {
+    "index": "draconic-damage-resistance-fire",
+    "description": "You have Resistance to fire damage, as determined by your Apex Ancestry trait."
+  },
+  {
+    "index": "draconic-damage-resistance-lightning",
+    "description": "You have Resistance to lightning damage, as determined by your Apex Ancestry trait."
+  },
+  {
+    "index": "draconic-damage-resistance-poison",
+    "description": "You have Resistance to poison damage, as determined by your Apex Ancestry trait."
+  },
+  {
+    "index": "draconic-ancestry",
+    "name": "Apex Ancestry",
+    "description": "Your bloodline carries the strain of an apex predator, a huge mutated Dragon of the wastes. Choose the kind of predator from the Apex Ancestors table. Your choice affects your Breath Weapon and Damage Resistance traits as well as your appearance.\nApex Ancestors\nPredator / Damage Type\nBlack / Acid\nBlue / Lightning\nBrass / Fire\nBronze / Lightning\nCopper / Acid\nGreen / Poison\nGold / Fire\nRed / Fire\nSilver / Cold\nWhite / Cold"
+  },
+  {
+    "index": "draconic-flight",
+    "name": "Apex Flight",
+    "description": "When you reach character level 5, you can draw on your predator blood to give yourself temporary flight. As a Bonus Action, you sprout glowing wings on your back that last for 10 minutes or until you retract the wings (no action required) or have the Incapacitated condition. During that time, you have a Fly Speed equal to your Speed. Your wings appear to be made of the same energy as your Breath Weapon. Once you use this trait, you can't use it again until you finish a Long Rest."
+  },
+  {
+    "index": "dwarven-resilience",
+    "name": "Bunkerfolk Resilience"
+  },
+  {
+    "index": "dwarven-toughness",
+    "name": "Bunkerfolk Toughness"
+  },
+  {
+    "index": "elven-lineage",
+    "name": "Sleepless Lineage",
+    "description": "Your people scattered after the collapse, and your lineage grants you supernatural abilities. Choose a lineage from the Sleepless Lineages table. You gain the level 1 benefit of that lineage.\nWhen you reach character levels 3 and 5, you learn a higher-level spell, as shown on the table.\nYou always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have of the appropriate level.\nSleepless Lineages\nTunnelfolk\nLevel 1. The range of your Darkvision increases to 120 feet. You also know the Dancing Lights cantrip.\nLevel 3. Faerie Fire\nLevel 5. Darkness\nTowerfolk\nLevel 1. You know the Prestidigitation cantrip. Whenever you finish a Long Rest, you can replace that cantrip with a different cantrip from the Mutationist spell list.\nLevel 3. Detect Magic\nLevel 5. Misty Step\nGreenfolk\nLevel 1. Your Speed increases to 35 feet. You also know the Druidcraft cantrip.\nLevel 3. Longstrider\nLevel 5. Pass without Trace\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the lineage)."
+  },
+  {
+    "index": "fey-ancestry",
+    "name": "Unbent Mind"
+  },
+  {
+    "index": "fiendish-legacy",
+    "name": "Machine Legacy",
+    "description": "A machine mind altered your ancestors and left you a legacy that grants you supernatural abilities. Choose a legacy from the Machine Legacies table. You gain the level 1 benefit of the chosen legacy.\nWhen you reach character levels 3 and 5, you learn a higher-level spell, as shown on the table.\nYou always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have of the appropriate level.\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the legacy).\nMachine Legacies\nPlague.\nLevel 1. You have Resistance to Poison damage. You also know the Poison Spray cantrip.\nLevel 3. Ray of Sickness\nLevel 5. Hold Person\nGrave.\nLevel 1. You have Resistance to Necrotic damage. You also know the Chill Touch cantrip.\nLevel 3. False Life\nLevel 5. Ray of Enfeeblement\nFurnace.\nLevel 1. You have Resistance to Fire damage. You also know the Fire Bolt cantrip.\nLevel 3. Hellish Rebuke\nLevel 5. Darkness"
+  },
+  {
+    "index": "giant-ancestry",
+    "name": "Hauler Strain",
+    "description": "You are descended from Giants, laborers whom mutation made enormous. Choose one of the following benefits—a supernatural gift of your strain; you can use the chosen benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest:\nBlink Jump (Cloud Giant). As a Bonus Action, you magically teleport up to 30 feet to an unoccupied space you can see.\nBurning Skin (Fire Giant). When you hit a target with an attack roll and deal damage to it, you can also deal 1d10 Fire damage to that target.\nChilling Grip (Frost Giant). When you hit a target with an attack roll and deal damage to it, you can also deal 1d6 Cold damage to that target and reduce its Speed by 10 feet until the start of your next turn.\nHeavy Hands (Hill Giant). When you hit a Large or smaller creature with an attack roll and deal damage to it, you can give that target the Prone condition.\nThick Bones (Stone Giant). When you take damage, you can take a Reaction to roll 1d12. Add your Constitution modifier to the number rolled and reduce the damage by that total.\nThunderclap (Storm Giant). When you take damage from a creature within 60 feet of you, you can take a Reaction to deal 1d8 Thunder damage to that creature."
+  },
+  {
+    "index": "giant-ancestry-clouds-jaunt",
+    "name": "Hauler Strain: Blink Jump"
+  },
+  {
+    "index": "giant-ancestry-fires-burn",
+    "name": "Hauler Strain: Burning Skin"
+  },
+  {
+    "index": "giant-ancestry-frosts-chill",
+    "name": "Hauler Strain: Chilling Grip"
+  },
+  {
+    "index": "giant-ancestry-hills-tumble",
+    "name": "Hauler Strain: Heavy Hands"
+  },
+  {
+    "index": "giant-ancestry-stones-endurance",
+    "name": "Hauler Strain: Thick Bones"
+  },
+  {
+    "index": "giant-ancestry-storms-thunder",
+    "name": "Hauler Strain: Thunderclap"
+  },
+  {
+    "index": "gnomish-cunning",
+    "name": "Tinkerfolk Cunning"
+  },
+  {
+    "index": "gnomish-lineage",
+    "name": "Tinkerfolk Lineage",
+    "description": "Your family's craft runs in the blood, and your lineage grants you supernatural abilities. Choose one of the following options; whichever one you choose, Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the lineage):\nThicket Tinker. You know the Minor Illusion cantrip. You also always have the Speak with Animals spell prepared. You can cast it without a spell slot a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest. You can also use any spell slots you have to cast the spell.\nScrap Tinker. You know the Mending and Prestidigitation cantrips. In addition, you can spend 10 minutes casting Prestidigitation to create a Tiny device built from scrap (AC 5, 1 HP), such as a toy, fire starter, or music box. When you create the device, you determine its function by choosing one effect from Prestidigitation; the device produces that effect whenever you or another creature takes a Bonus Action to activate it with a touch. If the chosen effect has options within it, you choose one of those options for the device when you create it.\nFor example, if you choose the spell's ignite-extinguish effect, you determine whether the device ignites or extinguishes fire; the device doesn't do both. You can have three such devices in existence at a time, and each falls apart 8 hours after its creation or when you dismantle it with a touch as a Utilize action."
+  },
+  {
+    "index": "gnomish-lineage-forest-gnome",
+    "name": "Tinkerfolk Lineage: Thicket Tinker"
+  },
+  {
+    "index": "gnomish-lineage-rock-gnome",
+    "name": "Tinkerfolk Lineage: Scrap Tinker",
+    "description": "You know the Prestidigitation cantrip. In addition, you can spend 10 minutes casting Prestidigitation to create a Tiny device built from scrap (AC 5, 1 HP), such as a toy, fire starter, or music box. When you create the device, you determine its function by choosing one effect from Prestidigitation; the device produces that effect whenever you or another creature takes a Bonus Action to activate it with a touch. If the chosen effect has options within it, you choose one of those options for the device when you create it. For example, if you choose the spell’s ignite-extinguish effect, you determine whether the device ignites or extinguishes fire; the device doesn’t do both. You can have three such devices in existence at a time, and each falls apart 8 hours after its creation or when you dismantle it with a touch as a Utilize action."
+  },
+  {
+    "index": "halfling-nimbleness",
+    "name": "Smallkin Nimbleness"
+  },
+  {
+    "index": "high-elf-cantrip-versatility",
+    "name": "Towerfolk: Cantrip Versatility",
+    "description": "You know the Prestidigitation cantrip. Whenever you finish a Long Rest, you can replace that cantrip with a different cantrip from the Mutationist spell list."
+  },
+  {
+    "index": "otherworldly-presence",
+    "name": "Unsettling Presence",
+    "description": "You know the Thaumaturgy cantrip. When you cast it with this trait, the spell uses the same spellcasting ability you use for your Machine Legacy trait."
+  },
+  {
+    "index": "stonecunning",
+    "name": "Stone Ear"
+  },
+  {
+    "index": "trance",
+    "name": "Waking Rest",
+    "description": "You don't need to sleep, and magic can't put you to sleep. You can finish a Long Rest in 4 hours if you spend those hours in a still, open-eyed daze, during which you retain consciousness."
+  },
+  {
+    "index": "wood-elf-speed-increase",
+    "name": "Greenfolk: Movement Speed Increase"
+  }
+]

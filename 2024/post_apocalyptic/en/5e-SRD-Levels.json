@@ -1,0 +1,1134 @@
+[
+  {
+    "index": "barbarian-1",
+    "name": "Ravager 1"
+  },
+  {
+    "index": "barbarian-2",
+    "name": "Ravager 2"
+  },
+  {
+    "index": "barbarian-3",
+    "name": "Ravager 3"
+  },
+  {
+    "index": "barbarian-4",
+    "name": "Ravager 4"
+  },
+  {
+    "index": "barbarian-5",
+    "name": "Ravager 5"
+  },
+  {
+    "index": "barbarian-6",
+    "name": "Ravager 6"
+  },
+  {
+    "index": "barbarian-7",
+    "name": "Ravager 7"
+  },
+  {
+    "index": "barbarian-8",
+    "name": "Ravager 8"
+  },
+  {
+    "index": "barbarian-9",
+    "name": "Ravager 9"
+  },
+  {
+    "index": "barbarian-10",
+    "name": "Ravager 10"
+  },
+  {
+    "index": "barbarian-11",
+    "name": "Ravager 11"
+  },
+  {
+    "index": "barbarian-12",
+    "name": "Ravager 12"
+  },
+  {
+    "index": "barbarian-13",
+    "name": "Ravager 13"
+  },
+  {
+    "index": "barbarian-14",
+    "name": "Ravager 14"
+  },
+  {
+    "index": "barbarian-15",
+    "name": "Ravager 15"
+  },
+  {
+    "index": "barbarian-16",
+    "name": "Ravager 16"
+  },
+  {
+    "index": "barbarian-17",
+    "name": "Ravager 17"
+  },
+  {
+    "index": "barbarian-18",
+    "name": "Ravager 18"
+  },
+  {
+    "index": "barbarian-19",
+    "name": "Ravager 19"
+  },
+  {
+    "index": "barbarian-20",
+    "name": "Ravager 20"
+  },
+  {
+    "index": "berserker-3",
+    "name": "Red Haze 3"
+  },
+  {
+    "index": "berserker-6",
+    "name": "Red Haze 6"
+  },
+  {
+    "index": "berserker-10",
+    "name": "Red Haze 10"
+  },
+  {
+    "index": "berserker-14",
+    "name": "Red Haze 14"
+  },
+  {
+    "index": "bard-1",
+    "name": "Songkeeper 1"
+  },
+  {
+    "index": "bard-2",
+    "name": "Songkeeper 2"
+  },
+  {
+    "index": "bard-3",
+    "name": "Songkeeper 3"
+  },
+  {
+    "index": "bard-4",
+    "name": "Songkeeper 4"
+  },
+  {
+    "index": "bard-5",
+    "name": "Songkeeper 5"
+  },
+  {
+    "index": "bard-6",
+    "name": "Songkeeper 6"
+  },
+  {
+    "index": "bard-7",
+    "name": "Songkeeper 7"
+  },
+  {
+    "index": "bard-8",
+    "name": "Songkeeper 8"
+  },
+  {
+    "index": "bard-9",
+    "name": "Songkeeper 9"
+  },
+  {
+    "index": "bard-10",
+    "name": "Songkeeper 10"
+  },
+  {
+    "index": "bard-11",
+    "name": "Songkeeper 11"
+  },
+  {
+    "index": "bard-12",
+    "name": "Songkeeper 12"
+  },
+  {
+    "index": "bard-13",
+    "name": "Songkeeper 13"
+  },
+  {
+    "index": "bard-14",
+    "name": "Songkeeper 14"
+  },
+  {
+    "index": "bard-15",
+    "name": "Songkeeper 15"
+  },
+  {
+    "index": "bard-16",
+    "name": "Songkeeper 16"
+  },
+  {
+    "index": "bard-17",
+    "name": "Songkeeper 17"
+  },
+  {
+    "index": "bard-18",
+    "name": "Songkeeper 18"
+  },
+  {
+    "index": "bard-19",
+    "name": "Songkeeper 19"
+  },
+  {
+    "index": "bard-20",
+    "name": "Songkeeper 20"
+  },
+  {
+    "index": "lore-3",
+    "name": "Archive 3"
+  },
+  {
+    "index": "lore-6",
+    "name": "Archive 6"
+  },
+  {
+    "index": "lore-14",
+    "name": "Archive 14"
+  },
+  {
+    "index": "cleric-1",
+    "name": "Preacher 1"
+  },
+  {
+    "index": "cleric-2",
+    "name": "Preacher 2"
+  },
+  {
+    "index": "cleric-3",
+    "name": "Preacher 3"
+  },
+  {
+    "index": "cleric-4",
+    "name": "Preacher 4"
+  },
+  {
+    "index": "cleric-5",
+    "name": "Preacher 5"
+  },
+  {
+    "index": "cleric-6",
+    "name": "Preacher 6"
+  },
+  {
+    "index": "cleric-7",
+    "name": "Preacher 7"
+  },
+  {
+    "index": "cleric-8",
+    "name": "Preacher 8"
+  },
+  {
+    "index": "cleric-9",
+    "name": "Preacher 9"
+  },
+  {
+    "index": "cleric-10",
+    "name": "Preacher 10"
+  },
+  {
+    "index": "cleric-11",
+    "name": "Preacher 11"
+  },
+  {
+    "index": "cleric-12",
+    "name": "Preacher 12"
+  },
+  {
+    "index": "cleric-13",
+    "name": "Preacher 13"
+  },
+  {
+    "index": "cleric-14",
+    "name": "Preacher 14"
+  },
+  {
+    "index": "cleric-15",
+    "name": "Preacher 15"
+  },
+  {
+    "index": "cleric-16",
+    "name": "Preacher 16"
+  },
+  {
+    "index": "cleric-17",
+    "name": "Preacher 17"
+  },
+  {
+    "index": "cleric-18",
+    "name": "Preacher 18"
+  },
+  {
+    "index": "cleric-19",
+    "name": "Preacher 19"
+  },
+  {
+    "index": "cleric-20",
+    "name": "Preacher 20"
+  },
+  {
+    "index": "life-3",
+    "name": "Mercy 3"
+  },
+  {
+    "index": "life-6",
+    "name": "Mercy 6"
+  },
+  {
+    "index": "life-17",
+    "name": "Mercy 17"
+  },
+  {
+    "index": "druid-1",
+    "name": "Wildkin 1"
+  },
+  {
+    "index": "druid-2",
+    "name": "Wildkin 2"
+  },
+  {
+    "index": "druid-3",
+    "name": "Wildkin 3"
+  },
+  {
+    "index": "druid-4",
+    "name": "Wildkin 4"
+  },
+  {
+    "index": "druid-5",
+    "name": "Wildkin 5"
+  },
+  {
+    "index": "druid-6",
+    "name": "Wildkin 6"
+  },
+  {
+    "index": "druid-7",
+    "name": "Wildkin 7"
+  },
+  {
+    "index": "druid-8",
+    "name": "Wildkin 8"
+  },
+  {
+    "index": "druid-9",
+    "name": "Wildkin 9"
+  },
+  {
+    "index": "druid-10",
+    "name": "Wildkin 10"
+  },
+  {
+    "index": "druid-11",
+    "name": "Wildkin 11"
+  },
+  {
+    "index": "druid-12",
+    "name": "Wildkin 12"
+  },
+  {
+    "index": "druid-13",
+    "name": "Wildkin 13"
+  },
+  {
+    "index": "druid-14",
+    "name": "Wildkin 14"
+  },
+  {
+    "index": "druid-15",
+    "name": "Wildkin 15"
+  },
+  {
+    "index": "druid-16",
+    "name": "Wildkin 16"
+  },
+  {
+    "index": "druid-17",
+    "name": "Wildkin 17"
+  },
+  {
+    "index": "druid-18",
+    "name": "Wildkin 18"
+  },
+  {
+    "index": "druid-19",
+    "name": "Wildkin 19"
+  },
+  {
+    "index": "druid-20",
+    "name": "Wildkin 20"
+  },
+  {
+    "index": "land-3",
+    "name": "Scarred Land 3"
+  },
+  {
+    "index": "land-6",
+    "name": "Scarred Land 6"
+  },
+  {
+    "index": "land-10",
+    "name": "Scarred Land 10"
+  },
+  {
+    "index": "land-14",
+    "name": "Scarred Land 14"
+  },
+  {
+    "index": "fighter-1",
+    "name": "Scrapper 1"
+  },
+  {
+    "index": "fighter-2",
+    "name": "Scrapper 2"
+  },
+  {
+    "index": "fighter-3",
+    "name": "Scrapper 3"
+  },
+  {
+    "index": "fighter-4",
+    "name": "Scrapper 4"
+  },
+  {
+    "index": "fighter-5",
+    "name": "Scrapper 5"
+  },
+  {
+    "index": "fighter-6",
+    "name": "Scrapper 6"
+  },
+  {
+    "index": "fighter-7",
+    "name": "Scrapper 7"
+  },
+  {
+    "index": "fighter-8",
+    "name": "Scrapper 8"
+  },
+  {
+    "index": "fighter-9",
+    "name": "Scrapper 9"
+  },
+  {
+    "index": "fighter-10",
+    "name": "Scrapper 10"
+  },
+  {
+    "index": "fighter-11",
+    "name": "Scrapper 11"
+  },
+  {
+    "index": "fighter-12",
+    "name": "Scrapper 12"
+  },
+  {
+    "index": "fighter-13",
+    "name": "Scrapper 13"
+  },
+  {
+    "index": "fighter-14",
+    "name": "Scrapper 14"
+  },
+  {
+    "index": "fighter-15",
+    "name": "Scrapper 15"
+  },
+  {
+    "index": "fighter-16",
+    "name": "Scrapper 16"
+  },
+  {
+    "index": "fighter-17",
+    "name": "Scrapper 17"
+  },
+  {
+    "index": "fighter-18",
+    "name": "Scrapper 18"
+  },
+  {
+    "index": "fighter-19",
+    "name": "Scrapper 19"
+  },
+  {
+    "index": "fighter-20",
+    "name": "Scrapper 20"
+  },
+  {
+    "index": "champion-3",
+    "name": "Pit Champion 3"
+  },
+  {
+    "index": "champion-7",
+    "name": "Pit Champion 7"
+  },
+  {
+    "index": "champion-10",
+    "name": "Pit Champion 10"
+  },
+  {
+    "index": "champion-15",
+    "name": "Pit Champion 15"
+  },
+  {
+    "index": "champion-18",
+    "name": "Pit Champion 18"
+  },
+  {
+    "index": "monk-1",
+    "name": "Striker 1"
+  },
+  {
+    "index": "monk-2",
+    "name": "Striker 2"
+  },
+  {
+    "index": "monk-3",
+    "name": "Striker 3"
+  },
+  {
+    "index": "monk-4",
+    "name": "Striker 4"
+  },
+  {
+    "index": "monk-5",
+    "name": "Striker 5"
+  },
+  {
+    "index": "monk-6",
+    "name": "Striker 6"
+  },
+  {
+    "index": "monk-7",
+    "name": "Striker 7"
+  },
+  {
+    "index": "monk-8",
+    "name": "Striker 8"
+  },
+  {
+    "index": "monk-9",
+    "name": "Striker 9"
+  },
+  {
+    "index": "monk-10",
+    "name": "Striker 10"
+  },
+  {
+    "index": "monk-11",
+    "name": "Striker 11"
+  },
+  {
+    "index": "monk-12",
+    "name": "Striker 12"
+  },
+  {
+    "index": "monk-13",
+    "name": "Striker 13"
+  },
+  {
+    "index": "monk-14",
+    "name": "Striker 14"
+  },
+  {
+    "index": "monk-15",
+    "name": "Striker 15"
+  },
+  {
+    "index": "monk-16",
+    "name": "Striker 16"
+  },
+  {
+    "index": "monk-17",
+    "name": "Striker 17"
+  },
+  {
+    "index": "monk-18",
+    "name": "Striker 18"
+  },
+  {
+    "index": "monk-19",
+    "name": "Striker 19"
+  },
+  {
+    "index": "monk-20",
+    "name": "Striker 20"
+  },
+  {
+    "index": "open-hand-3",
+    "name": "Bare Fist 3"
+  },
+  {
+    "index": "open-hand-6",
+    "name": "Bare Fist 6"
+  },
+  {
+    "index": "open-hand-11",
+    "name": "Bare Fist 11"
+  },
+  {
+    "index": "open-hand-17",
+    "name": "Bare Fist 17"
+  },
+  {
+    "index": "paladin-1",
+    "name": "Oathbound 1"
+  },
+  {
+    "index": "paladin-2",
+    "name": "Oathbound 2"
+  },
+  {
+    "index": "paladin-3",
+    "name": "Oathbound 3"
+  },
+  {
+    "index": "paladin-4",
+    "name": "Oathbound 4"
+  },
+  {
+    "index": "paladin-5",
+    "name": "Oathbound 5"
+  },
+  {
+    "index": "paladin-6",
+    "name": "Oathbound 6"
+  },
+  {
+    "index": "paladin-7",
+    "name": "Oathbound 7"
+  },
+  {
+    "index": "paladin-8",
+    "name": "Oathbound 8"
+  },
+  {
+    "index": "paladin-9",
+    "name": "Oathbound 9"
+  },
+  {
+    "index": "paladin-10",
+    "name": "Oathbound 10"
+  },
+  {
+    "index": "paladin-11",
+    "name": "Oathbound 11"
+  },
+  {
+    "index": "paladin-12",
+    "name": "Oathbound 12"
+  },
+  {
+    "index": "paladin-13",
+    "name": "Oathbound 13"
+  },
+  {
+    "index": "paladin-14",
+    "name": "Oathbound 14"
+  },
+  {
+    "index": "paladin-15",
+    "name": "Oathbound 15"
+  },
+  {
+    "index": "paladin-16",
+    "name": "Oathbound 16"
+  },
+  {
+    "index": "paladin-17",
+    "name": "Oathbound 17"
+  },
+  {
+    "index": "paladin-18",
+    "name": "Oathbound 18"
+  },
+  {
+    "index": "paladin-19",
+    "name": "Oathbound 19"
+  },
+  {
+    "index": "paladin-20",
+    "name": "Oathbound 20"
+  },
+  {
+    "index": "devotion-3",
+    "name": "Last Light 3"
+  },
+  {
+    "index": "devotion-7",
+    "name": "Last Light 7"
+  },
+  {
+    "index": "devotion-15",
+    "name": "Last Light 15"
+  },
+  {
+    "index": "devotion-20",
+    "name": "Last Light 20"
+  },
+  {
+    "index": "ranger-1",
+    "name": "Tracker 1"
+  },
+  {
+    "index": "ranger-2",
+    "name": "Tracker 2"
+  },
+  {
+    "index": "ranger-3",
+    "name": "Tracker 3"
+  },
+  {
+    "index": "ranger-4",
+    "name": "Tracker 4"
+  },
+  {
+    "index": "ranger-5",
+    "name": "Tracker 5"
+  },
+  {
+    "index": "ranger-6",
+    "name": "Tracker 6"
+  },
+  {
+    "index": "ranger-7",
+    "name": "Tracker 7"
+  },
+  {
+    "index": "ranger-8",
+    "name": "Tracker 8"
+  },
+  {
+    "index": "ranger-9",
+    "name": "Tracker 9"
+  },
+  {
+    "index": "ranger-10",
+    "name": "Tracker 10"
+  },
+  {
+    "index": "ranger-11",
+    "name": "Tracker 11"
+  },
+  {
+    "index": "ranger-12",
+    "name": "Tracker 12"
+  },
+  {
+    "index": "ranger-13",
+    "name": "Tracker 13"
+  },
+  {
+    "index": "ranger-14",
+    "name": "Tracker 14"
+  },
+  {
+    "index": "ranger-15",
+    "name": "Tracker 15"
+  },
+  {
+    "index": "ranger-16",
+    "name": "Tracker 16"
+  },
+  {
+    "index": "ranger-17",
+    "name": "Tracker 17"
+  },
+  {
+    "index": "ranger-18",
+    "name": "Tracker 18"
+  },
+  {
+    "index": "ranger-19",
+    "name": "Tracker 19"
+  },
+  {
+    "index": "ranger-20",
+    "name": "Tracker 20"
+  },
+  {
+    "index": "rogue-1",
+    "name": "Prowler 1"
+  },
+  {
+    "index": "rogue-2",
+    "name": "Prowler 2"
+  },
+  {
+    "index": "rogue-3",
+    "name": "Prowler 3"
+  },
+  {
+    "index": "rogue-4",
+    "name": "Prowler 4"
+  },
+  {
+    "index": "rogue-5",
+    "name": "Prowler 5"
+  },
+  {
+    "index": "rogue-6",
+    "name": "Prowler 6"
+  },
+  {
+    "index": "rogue-7",
+    "name": "Prowler 7"
+  },
+  {
+    "index": "rogue-8",
+    "name": "Prowler 8"
+  },
+  {
+    "index": "rogue-9",
+    "name": "Prowler 9"
+  },
+  {
+    "index": "rogue-10",
+    "name": "Prowler 10"
+  },
+  {
+    "index": "rogue-11",
+    "name": "Prowler 11"
+  },
+  {
+    "index": "rogue-12",
+    "name": "Prowler 12"
+  },
+  {
+    "index": "rogue-13",
+    "name": "Prowler 13"
+  },
+  {
+    "index": "rogue-14",
+    "name": "Prowler 14"
+  },
+  {
+    "index": "rogue-15",
+    "name": "Prowler 15"
+  },
+  {
+    "index": "rogue-16",
+    "name": "Prowler 16"
+  },
+  {
+    "index": "rogue-17",
+    "name": "Prowler 17"
+  },
+  {
+    "index": "rogue-18",
+    "name": "Prowler 18"
+  },
+  {
+    "index": "rogue-19",
+    "name": "Prowler 19"
+  },
+  {
+    "index": "rogue-20",
+    "name": "Prowler 20"
+  },
+  {
+    "index": "thief-3",
+    "name": "Looter 3"
+  },
+  {
+    "index": "thief-9",
+    "name": "Looter 9"
+  },
+  {
+    "index": "thief-13",
+    "name": "Looter 13"
+  },
+  {
+    "index": "thief-17",
+    "name": "Looter 17"
+  },
+  {
+    "index": "sorcerer-1",
+    "name": "Radborn 1"
+  },
+  {
+    "index": "sorcerer-2",
+    "name": "Radborn 2"
+  },
+  {
+    "index": "sorcerer-3",
+    "name": "Radborn 3"
+  },
+  {
+    "index": "sorcerer-4",
+    "name": "Radborn 4"
+  },
+  {
+    "index": "sorcerer-5",
+    "name": "Radborn 5"
+  },
+  {
+    "index": "sorcerer-6",
+    "name": "Radborn 6"
+  },
+  {
+    "index": "sorcerer-7",
+    "name": "Radborn 7"
+  },
+  {
+    "index": "sorcerer-8",
+    "name": "Radborn 8"
+  },
+  {
+    "index": "sorcerer-9",
+    "name": "Radborn 9"
+  },
+  {
+    "index": "sorcerer-10",
+    "name": "Radborn 10"
+  },
+  {
+    "index": "sorcerer-11",
+    "name": "Radborn 11"
+  },
+  {
+    "index": "sorcerer-12",
+    "name": "Radborn 12"
+  },
+  {
+    "index": "sorcerer-13",
+    "name": "Radborn 13"
+  },
+  {
+    "index": "sorcerer-14",
+    "name": "Radborn 14"
+  },
+  {
+    "index": "sorcerer-15",
+    "name": "Radborn 15"
+  },
+  {
+    "index": "sorcerer-16",
+    "name": "Radborn 16"
+  },
+  {
+    "index": "sorcerer-17",
+    "name": "Radborn 17"
+  },
+  {
+    "index": "sorcerer-18",
+    "name": "Radborn 18"
+  },
+  {
+    "index": "sorcerer-19",
+    "name": "Radborn 19"
+  },
+  {
+    "index": "sorcerer-20",
+    "name": "Radborn 20"
+  },
+  {
+    "index": "draconic-sorcery-3",
+    "name": "Apex Blood 3"
+  },
+  {
+    "index": "draconic-sorcery-6",
+    "name": "Apex Blood 6"
+  },
+  {
+    "index": "draconic-sorcery-14",
+    "name": "Apex Blood 14"
+  },
+  {
+    "index": "draconic-sorcery-18",
+    "name": "Apex Blood 18"
+  },
+  {
+    "index": "warlock-1",
+    "name": "Host 1"
+  },
+  {
+    "index": "warlock-2",
+    "name": "Host 2"
+  },
+  {
+    "index": "warlock-3",
+    "name": "Host 3"
+  },
+  {
+    "index": "warlock-4",
+    "name": "Host 4"
+  },
+  {
+    "index": "warlock-5",
+    "name": "Host 5"
+  },
+  {
+    "index": "warlock-6",
+    "name": "Host 6"
+  },
+  {
+    "index": "warlock-7",
+    "name": "Host 7"
+  },
+  {
+    "index": "warlock-8",
+    "name": "Host 8"
+  },
+  {
+    "index": "warlock-9",
+    "name": "Host 9"
+  },
+  {
+    "index": "warlock-10",
+    "name": "Host 10"
+  },
+  {
+    "index": "warlock-11",
+    "name": "Host 11"
+  },
+  {
+    "index": "warlock-12",
+    "name": "Host 12"
+  },
+  {
+    "index": "warlock-13",
+    "name": "Host 13"
+  },
+  {
+    "index": "warlock-14",
+    "name": "Host 14"
+  },
+  {
+    "index": "warlock-15",
+    "name": "Host 15"
+  },
+  {
+    "index": "warlock-16",
+    "name": "Host 16"
+  },
+  {
+    "index": "warlock-17",
+    "name": "Host 17"
+  },
+  {
+    "index": "warlock-18",
+    "name": "Host 18"
+  },
+  {
+    "index": "warlock-19",
+    "name": "Host 19"
+  },
+  {
+    "index": "warlock-20",
+    "name": "Host 20"
+  },
+  {
+    "index": "fiend-patron-3",
+    "name": "Cruel Mind 3"
+  },
+  {
+    "index": "fiend-patron-6",
+    "name": "Cruel Mind 6"
+  },
+  {
+    "index": "fiend-patron-10",
+    "name": "Cruel Mind 10"
+  },
+  {
+    "index": "fiend-patron-14",
+    "name": "Cruel Mind 14"
+  },
+  {
+    "index": "wizard-1",
+    "name": "Mutationist 1"
+  },
+  {
+    "index": "wizard-2",
+    "name": "Mutationist 2"
+  },
+  {
+    "index": "wizard-3",
+    "name": "Mutationist 3"
+  },
+  {
+    "index": "wizard-4",
+    "name": "Mutationist 4"
+  },
+  {
+    "index": "wizard-5",
+    "name": "Mutationist 5"
+  },
+  {
+    "index": "wizard-6",
+    "name": "Mutationist 6"
+  },
+  {
+    "index": "wizard-7",
+    "name": "Mutationist 7"
+  },
+  {
+    "index": "wizard-8",
+    "name": "Mutationist 8"
+  },
+  {
+    "index": "wizard-9",
+    "name": "Mutationist 9"
+  },
+  {
+    "index": "wizard-10",
+    "name": "Mutationist 10"
+  },
+  {
+    "index": "wizard-11",
+    "name": "Mutationist 11"
+  },
+  {
+    "index": "wizard-12",
+    "name": "Mutationist 12"
+  },
+  {
+    "index": "wizard-13",
+    "name": "Mutationist 13"
+  },
+  {
+    "index": "wizard-14",
+    "name": "Mutationist 14"
+  },
+  {
+    "index": "wizard-15",
+    "name": "Mutationist 15"
+  },
+  {
+    "index": "wizard-16",
+    "name": "Mutationist 16"
+  },
+  {
+    "index": "wizard-17",
+    "name": "Mutationist 17"
+  },
+  {
+    "index": "wizard-18",
+    "name": "Mutationist 18"
+  },
+  {
+    "index": "wizard-19",
+    "name": "Mutationist 19"
+  },
+  {
+    "index": "wizard-20",
+    "name": "Mutationist 20"
+  },
+  {
+    "index": "evoker-3",
+    "name": "Detonator 3"
+  },
+  {
+    "index": "evoker-6",
+    "name": "Detonator 6"
+  },
+  {
+    "index": "evoker-10",
+    "name": "Detonator 10"
+  },
+  {
+    "index": "evoker-14",
+    "name": "Detonator 14"
+  }
+]

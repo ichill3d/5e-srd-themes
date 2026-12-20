@@ -1,0 +1,34 @@
+[
+  {
+    "index": "dragonborn",
+    "name": "Scalekin"
+  },
+  {
+    "index": "dwarf",
+    "name": "Bunkerfolk"
+  },
+  {
+    "index": "elf",
+    "name": "Sleepless"
+  },
+  {
+    "index": "gnome",
+    "name": "Tinkerfolk"
+  },
+  {
+    "index": "goliath",
+    "name": "Hauler"
+  },
+  {
+    "index": "halfling",
+    "name": "Smallkin"
+  },
+  {
+    "index": "orc",
+    "name": "Dustrunner"
+  },
+  {
+    "index": "tiefling",
+    "name": "Wireblood"
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "key": "cyberpunk",
+  "label": "Cyberpunk",
+  "version": 1,
+  "langs": ["en"],
+  "description": "One endless city, owned floor by floor by a handful of megacorps. The rich live above the smog, and everyone else rents what is left below. Almost everybody carries implants, and most still owe money on them. Crews for hire steal data, people and prototypes, and hope the client pays.",
+  "tone": "Neon, rain and corporate greed. Terse street slang, cynical but not comedic.",
+  "naming": {
+    "style": "Clipped street slang or a cold product name. One or two words. No numbers in place of letters.",
+    "good": ["Burnout", "Ghost Coat"],
+    "bad": ["H4x0r Blast", "Cyber Neon Cyber Strike"]
+  },
+  "magic_is": "hacks, drones and black-market implants",
+  "power_sources": {
+    "wizard": "writes custom code and keeps every program in a private deck",
+    "sorcerer": "experimental implants, wired in before they could refuse",
+    "bard": "performance, fame and signals hidden in the sound",
+    "cleric_paladin": "a direct line to a rogue AI, or loyalty to a cause it backs",
+    "druid_ranger": "drone swarms, engineered animals and the city's forgotten places",
+    "warlock": "hardware on loan from a megacorp or an AI, with strings attached",
+    "monk": "tuned reflex implants and strict discipline"
+  },
+  "magic_schools": {
+    "abjuration": "firewalls and personal shielding",
+    "conjuration": "drone deliveries and street-printed gear",
+    "divination": "tapped cameras, data mining and prediction software",
+    "enchantment": "neural hacks and targeted persuasion",
+    "evocation": "overloads, arcs and weaponized power grids",
+    "illusion": "holograms and hijacked optics",
+    "necromancy": "failing implants and bodies run by remote",
+    "transmutation": "body modification and smart matter"
+  },
+  "gods_are": "rogue AIs and the megacorps that own everything",
+  "species": "Humans set apart by gene editing, heavy modification and the district they were born in.",
+  "weapons": "monoblades and smart guns",
+  "items": {
+    "armor": "armor-weave coats, riot plates and subdermal mesh",
+    "potions": "stim shots and designer doses",
+    "scrolls": "single-use program chips that fry after running",
+    "wondrous": "stolen prototypes and illegal implants"
+  },
+  "creatures": {
+    "undead": "dead bodies still driven by their implants",
+    "fiends": "hostile AIs that trade in debts and lives",
+    "dragons": "colossal corporate bioweapons with minds of their own"
+  },
+  "damage_looks": {
+    "radiant": "searing laser light",
+    "necrotic": "nerve burn and implant rejection",
+    "force": "a kinetic shockwave"
+  },
+  "rename_classes": true,
+  "avoid": ["Cyberpunk 2077, Shadowrun or Blade Runner terms", "jokes", "real brand names"]
+}

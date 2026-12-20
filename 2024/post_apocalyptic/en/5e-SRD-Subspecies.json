@@ -1,0 +1,98 @@
+[
+  {
+    "index": "draconic-ancestor-black",
+    "name": "Apex Ancestor: Black"
+  },
+  {
+    "index": "draconic-ancestor-blue",
+    "name": "Apex Ancestor: Blue"
+  },
+  {
+    "index": "draconic-ancestor-brass",
+    "name": "Apex Ancestor: Brass"
+  },
+  {
+    "index": "draconic-ancestor-bronze",
+    "name": "Apex Ancestor: Bronze"
+  },
+  {
+    "index": "draconic-ancestor-copper",
+    "name": "Apex Ancestor: Copper"
+  },
+  {
+    "index": "draconic-ancestor-gold",
+    "name": "Apex Ancestor: Gold"
+  },
+  {
+    "index": "draconic-ancestor-green",
+    "name": "Apex Ancestor: Green"
+  },
+  {
+    "index": "draconic-ancestor-red",
+    "name": "Apex Ancestor: Red"
+  },
+  {
+    "index": "draconic-ancestor-silver",
+    "name": "Apex Ancestor: Silver"
+  },
+  {
+    "index": "draconic-ancestor-white",
+    "name": "Apex Ancestor: White"
+  },
+  {
+    "index": "elven-lineage-drow",
+    "name": "Sleepless Lineage: Tunnelfolk"
+  },
+  {
+    "index": "elven-lineage-high-elf",
+    "name": "Sleepless Lineage: Towerfolk"
+  },
+  {
+    "index": "elven-lineage-wood-elf",
+    "name": "Sleepless Lineage: Greenfolk"
+  },
+  {
+    "index": "gnomish-lineage-forest-gnome",
+    "name": "Tinkerfolk Lineage: Thicket Tinker"
+  },
+  {
+    "index": "gnomish-lineage-rock-gnome",
+    "name": "Tinkerfolk Lineage: Scrap Tinker"
+  },
+  {
+    "index": "giant-ancestry-clouds-jaunt",
+    "name": "Hauler Strain: Blink Jump"
+  },
+  {
+    "index": "giant-ancestry-fires-burn",
+    "name": "Hauler Strain: Burning Skin"
+  },
+  {
+    "index": "giant-ancestry-frosts-chill",
+    "name": "Hauler Strain: Chilling Grip"
+  },
+  {
+    "index": "giant-ancestry-hills-tumble",
+    "name": "Hauler Strain: Heavy Hands"
+  },
+  {
+    "index": "giant-ancestry-stones-endurance",
+    "name": "Hauler Strain: Thick Bones"
+  },
+  {
+    "index": "giant-ancestry-storms-thunder",
+    "name": "Hauler Strain: Thunderclap"
+  },
+  {
+    "index": "fiendish-legacy-abyssal",
+    "name": "Machine Legacy: Plague"
+  },
+  {
+    "index": "fiendish-legacy-chthonic",
+    "name": "Machine Legacy: Grave"
+  },
+  {
+    "index": "fiendish-legacy-infernal",
+    "name": "Machine Legacy: Furnace"
+  }
+]

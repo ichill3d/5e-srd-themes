@@ -1,0 +1,14 @@
+[
+  {
+    "index": "arcane-foci",
+    "name": "Power Foci"
+  },
+  {
+    "index": "druidic-foci",
+    "name": "Wild Foci"
+  },
+  {
+    "index": "holy-symbols",
+    "name": "Relics"
+  }
+]

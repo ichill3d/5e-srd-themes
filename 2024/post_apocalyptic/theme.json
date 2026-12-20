@@ -1,0 +1,54 @@
+{
+  "key": "post_apocalyptic",
+  "label": "Post-Apocalyptic",
+  "version": 1,
+  "langs": ["en"],
+  "description": "Generations ago the old world burned. Survivors live in walled settlements, bunkers and wandering convoys, trading salvage and clean water. Old machines still run in the ruins, and some of them think. Radiation has changed the land, the animals and some of the people.",
+  "tone": "Harsh, scavenged survival generations after the collapse. Grim, with a little stubborn hope.",
+  "naming": {
+    "style": "Short, blunt words a scavenger would use. One or two words. No Latin, no technobabble.",
+    "good": ["Scrap Ward", "Rad Surge"],
+    "bad": ["Quantum Barrier", "Arcane Wasteland Shield"]
+  },
+  "magic_is": "mutation, strange radiation and half-understood old-world devices. Mutation has awakened telekinetic powers in some survivors.",
+  "power_sources": {
+    "wizard": "studies and applies mutation as science and extracts power from mutated matter",
+    "sorcerer": "born with a mutation, often telekinetic",
+    "bard": "old songs and broadcasts that stir the mind",
+    "cleric_paladin": "faith in a relic, a sentient machine",
+    "druid_ranger": "bonded with the mutated wilds",
+    "warlock": "implanted with a sentient machine or AI",
+    "monk": "a mutated body trained to its limit"
+  },
+  "magic_schools": {
+    "abjuration": "shielding and decontamination",
+    "conjuration": "salvage drops and unstable old-world teleporters",
+    "divination": "scanners, old records and premonitions",
+    "enchantment": "signals and pheromones that bend the mind",
+    "evocation": "raw radiation and discharged power cells",
+    "illusion": "broken projectors and telepathic tricks",
+    "necromancy": "radiation that drains life or moves the dead",
+    "transmutation": "forced mutation and rebuilt matter"
+  },
+  "gods_are": "old-world relics and broadcasts that survivors worship. AIs and machines that have gained sentience are also worshipped.",
+  "species": "Mutant bloodlines and isolated communities, all descended from humans.",
+  "weapons": "machetes, pipe weapons and patched-up firearms",
+  "items": {
+    "armor": "road signs, tires and salvaged riot gear",
+    "potions": "home-brewed chems and expired medicine",
+    "scrolls": "old-world printouts that work once",
+    "wondrous": "pre-collapse devices nobody can rebuild"
+  },
+  "creatures": {
+    "undead": "the irradiated dead that still walk",
+    "fiends": "hostile machine minds",
+    "dragons": "huge mutated apex predators"
+  },
+  "damage_looks": {
+    "radiant": "searing radiation",
+    "necrotic": "wasting sickness",
+    "force": "telekinetic impact"
+  },
+  "rename_classes": true,
+  "avoid": ["Fallout or Mad Max terms", "jokes", "real brand names"]
+}

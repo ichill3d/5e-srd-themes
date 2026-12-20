@@ -1,0 +1,54 @@
+{
+  "key": "steampunk",
+  "label": "Steampunk",
+  "version": 1,
+  "langs": ["en"],
+  "description": "Great cities run on coal, brass and aether, a glowing crystal mined from deep below. Airships link them, and railways run beneath them. Guilds guard their patents as closely as any treasure. Inventors, sky pirates and factory barons race for the next discovery, while the workers breathe the soot.",
+  "tone": "Brass, soot and daring invention. Formal, slightly Victorian wording, sincere rather than silly.",
+  "naming": {
+    "style": "Names an inventor would put on a patent. One to three words. Formal, with a material or a mechanism.",
+    "good": ["Galvanic Lash", "Brass Aegis"],
+    "bad": ["Steamy McGearface", "Cog Cog Blaster"]
+  },
+  "magic_is": "aether drawn through coils, clockwork and galvanic engines",
+  "power_sources": {
+    "wizard": "studies aether as a science and records each formula in a workbook",
+    "sorcerer": "born with aether in the blood, usually near the mines",
+    "bard": "resonant instruments and stirring oratory",
+    "cleric_paladin": "devotion to a great engine and its founder's creed",
+    "druid_ranger": "wild aether beyond the cities and the beasts it changed",
+    "warlock": "a contract with a mind inside a forbidden engine",
+    "monk": "breath, balance and the precision of clockwork"
+  },
+  "magic_schools": {
+    "abjuration": "pressure shields and galvanic wards",
+    "conjuration": "aether portals and unfolding machines",
+    "divination": "calculating engines and fine lenses",
+    "enchantment": "mesmerism and tuned chimes",
+    "evocation": "steam, sparks and burning aether",
+    "illusion": "lantern projections and mirrors",
+    "necromancy": "galvanic current through dead or failing bodies",
+    "transmutation": "alchemy and reshaped metal"
+  },
+  "gods_are": "the great engines and the founders who built them",
+  "species": "Peoples of the cities, the mines and the sky, some changed by generations near aether.",
+  "weapons": "clockwork blades and pneumatic rifles",
+  "items": {
+    "armor": "riveted plate, reinforced greatcoats and spring-jointed mail",
+    "potions": "elixirs in stoppered glass",
+    "scrolls": "punch cards that burn up after one run",
+    "wondrous": "one-of-a-kind patents and lost prototypes"
+  },
+  "creatures": {
+    "undead": "corpses jolted back into motion by galvanic current",
+    "fiends": "cruel minds trapped inside forbidden engines",
+    "dragons": "great sky beasts with furnace hearts"
+  },
+  "damage_looks": {
+    "radiant": "blinding aether light",
+    "necrotic": "aether blight that withers flesh",
+    "force": "a burst of compressed aether"
+  },
+  "rename_classes": true,
+  "avoid": ["real inventors or historical figures", "jokes", "real brand names", "colonial stereotypes"]
+}

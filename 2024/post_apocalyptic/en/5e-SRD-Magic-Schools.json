@@ -1,0 +1,42 @@
+[
+  {
+    "index": "abjuration",
+    "name": "Shielding",
+    "description": "Blocks harm or scrubs it away"
+  },
+  {
+    "index": "conjuration",
+    "name": "Transport",
+    "description": "Moves creatures or objects from place to place"
+  },
+  {
+    "index": "divination",
+    "name": "Scanning",
+    "description": "Finds what is hidden or distant"
+  },
+  {
+    "index": "enchantment",
+    "name": "Mindbending",
+    "description": "Bends minds"
+  },
+  {
+    "index": "evocation",
+    "name": "Discharge",
+    "description": "Releases stored energy to create effects that are often destructive"
+  },
+  {
+    "index": "illusion",
+    "name": "Projection",
+    "description": "Fools the mind or senses"
+  },
+  {
+    "index": "necromancy",
+    "name": "Decay",
+    "description": "Manipulates life and death"
+  },
+  {
+    "index": "transmutation",
+    "name": "Mutation",
+    "description": "Changes creatures or objects into something else"
+  }
+]

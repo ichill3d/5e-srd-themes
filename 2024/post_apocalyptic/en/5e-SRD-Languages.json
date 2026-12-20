@@ -1,0 +1,63 @@
+[
+  {
+    "index": "draconic",
+    "name": "Scaletongue"
+  },
+  {
+    "index": "dwarvish",
+    "name": "Bunker Talk"
+  },
+  {
+    "index": "elvish",
+    "name": "Night Talk"
+  },
+  {
+    "index": "gnomish",
+    "name": "Tinker Talk"
+  },
+  {
+    "index": "halfling",
+    "name": "Smallkin"
+  },
+  {
+    "index": "orc",
+    "name": "Dustrunner"
+  },
+  {
+    "index": "abyssal",
+    "name": "Plague Code"
+  },
+  {
+    "index": "celestial",
+    "name": "Relic Code"
+  },
+  {
+    "index": "deep-speech",
+    "name": "Deep Signal"
+  },
+  {
+    "index": "druidic",
+    "name": "Wildtongue"
+  },
+  {
+    "index": "infernal",
+    "name": "Furnace Code"
+  },
+  {
+    "index": "primordial",
+    "name": "Storm Speech",
+    "note": "Storm Speech includes the Aquan, Auran, Ignan, and Terran dialects. Creatures that know one of these dialects can communicate with those that know a different one."
+  },
+  {
+    "index": "sylvan",
+    "name": "Green Talk"
+  },
+  {
+    "index": "thieves-cant",
+    "name": "Looters' Cant"
+  },
+  {
+    "index": "undercommon",
+    "name": "Tunnel Talk"
+  }
+]

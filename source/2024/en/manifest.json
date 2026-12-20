@@ -1,0 +1,32 @@
+{
+    "ref": "3fa06d725667bf8382b97de6e05ecc861ed4f80b",
+    "edition": "2024",
+    "fetched_at": "2026-12-01T16:19:51+00:00",
+    "files": {
+        "5e-SRD-Ability-Scores.json": "27f117bcef477273774f8e1c6554ac6a4d2e43551d5a2cb6d4277fb0945e0a6e",
+        "5e-SRD-Alignments.json": "9dddd583e53ba11cef7f377384d5bd78e050fbaf67b093eed811ac41a65e5ba5",
+        "5e-SRD-Backgrounds.json": "a4b8e0e470f931150fd3e7c1c8858edd4dd62e00c72c756f481ada47dae2431a",
+        "5e-SRD-Classes.json": "dd148b6f804e155af5bb6b624d7c084c45ec2af255ced567996e08cb079c63c2",
+        "5e-SRD-Conditions.json": "8c1d49897efa0f8cfd366f36f8cee62ed10b1bff051d3c6ce5827dfbb02a737a",
+        "5e-SRD-Damage-Types.json": "83f074f17afe6ec272b09eab6ac4305171e93cecf77584bd32b21f2e0123321f",
+        "5e-SRD-Equipment-Categories.json": "04843f406e3197d0b49d10173e9686996d2aad226e78b74a8e8b203149bb17cd",
+        "5e-SRD-Equipment.json": "8b67b6186103007ef4fad0f6991f1010c13d8434c231e3c836d66bf12b61bcd6",
+        "5e-SRD-Feats.json": "36670e6782126799f577b6e3d124ac23cccde071679a0e513e52d200b3ea2156",
+        "5e-SRD-Features.json": "4131702f7674be85bfcf4a54e2266444c639140e26e1795494d607cb25ed2190",
+        "5e-SRD-Languages.json": "56c0577430418d3cb6993f8e475ab9e60db8b0cc154fff9d0cbaf988a0ff92d5",
+        "5e-SRD-Levels.json": "d9782501b782df17a9a84af7819677d205aa33cb6edb6f6e12c0f56d1047d180",
+        "5e-SRD-Magic-Items.json": "b72f591ab19af1d1c367bee001f40cf84b7ac908069b65b74af6f57144cf8cfd",
+        "5e-SRD-Magic-Schools.json": "e828b264e4a7a3d9fa0a5f33bd8cd61690ae9cac4344502a23c0f7ece45b61f6",
+        "5e-SRD-Monsters.json": "71c37d1a8ec3a91180fc9f416ed3b0f39bc634d45bd687bd4c39159b3ba8a284",
+        "5e-SRD-Poisons.json": "e0aa4d9eba7f90d1344d4e36f95232b312cbb991afa86b8f1f7627bd4d8b160d",
+        "5e-SRD-Proficiencies.json": "70af1e839a7d735ff877333452622cbe2064e6394f827e20845d32a4c2618be9",
+        "5e-SRD-Skills.json": "f3aa1afd9c2f132882cbb17f72a41482f7578d167e72d166259d1455c4b73887",
+        "5e-SRD-Species.json": "f7ca52628c680a5b4e051bb4d6a9ded44a6a9ecef60a7c923140da9ce442ea5c",
+        "5e-SRD-Spells.json": "693c5247b2fffd061015722d478892976598fb5a7e63663715b88f884d803564",
+        "5e-SRD-Subclasses.json": "739e673b125feecd4cbe5bb994f87991a266d46b2feb871ef1ca5a98d5ddf69c",
+        "5e-SRD-Subspecies.json": "7c4f422aeb2d6990f692168747a5ca860e65f4658a4012f5206dee58099976d3",
+        "5e-SRD-Traits.json": "be1a046b86e0dfceb49e35f70c316a257eef7eb3a685c2dcc919d1fb92b5351e",
+        "5e-SRD-Weapon-Mastery-Properties.json": "0932ec552adfc63fdf87d8e5c3fad4035a728092c78e1c8a32a8712c4ce6d969",
+        "5e-SRD-Weapon-Properties.json": "a881e9fd8de5e332483871aa9a4e66756cef305582f96a5ff26198477a833db2"
+    }
+}

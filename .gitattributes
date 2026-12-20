@@ -1,0 +1,4 @@
+# source/ must stay byte-identical: its manifest.json holds SHA-256 hashes.
+*.json text eol=lf
+*.md text eol=lf
+source/** -text

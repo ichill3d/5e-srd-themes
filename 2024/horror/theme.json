@@ -1,0 +1,54 @@
+{
+  "key": "horror",
+  "label": "Horror",
+  "version": 1,
+  "langs": ["en"],
+  "description": "The world looks ordinary until night falls. Behind it, something old has begun to notice people. It leaks through in empty hospitals, family houses, drowned caves and closed carnivals. Most people look away. A few learn the old rites, and each of them has paid for it.",
+  "tone": "Slow dread in decaying, haunted places. Unsettling rather than gory.",
+  "naming": {
+    "style": "Quiet, plain words that feel slightly wrong. One to three words. Suggest, don't shout.",
+    "good": ["Borrowed Breath", "The Long Hush"],
+    "bad": ["Gore Explosion", "Ultimate Doom Curse"]
+  },
+  "magic_is": "occult rites and bargains that always feel like a mistake",
+  "power_sources": {
+    "wizard": "forbidden books, copied by hand and never fully understood",
+    "sorcerer": "a family curse that wakes in the blood",
+    "bard": "songs and stories that something else listens to",
+    "cleric_paladin": "vows to a nameless thing that sometimes answers",
+    "druid_ranger": "old pacts with the woods, the marsh and what lives there",
+    "warlock": "a signed bargain, with the price still to be named",
+    "monk": "a body hardened by fasting, pain and silence"
+  },
+  "magic_schools": {
+    "abjuration": "salt lines, seals and warding marks",
+    "conjuration": "things called through doors that should stay shut",
+    "divination": "séances, omens and dreams that come true",
+    "enchantment": "whispers that sound like your own thoughts",
+    "evocation": "cold flames and forces torn loose by a rite",
+    "illusion": "wrong reflections and voices from empty rooms",
+    "necromancy": "the dead, disturbed and made to serve",
+    "transmutation": "flesh and matter that forget their shape"
+  },
+  "gods_are": "nameless things that listen from outside the world",
+  "species": "People from old, marked bloodlines. Each family carries a trace of something not human.",
+  "weapons": "butcher's tools, ritual blades and old hunting guns",
+  "items": {
+    "armor": "heavy coats, leather aprons and old parade armor",
+    "potions": "tinctures in unlabeled bottles",
+    "scrolls": "occult pages that crumble once read aloud",
+    "wondrous": "heirlooms and keepsakes with a history"
+  },
+  "creatures": {
+    "undead": "the dead who were not left in peace",
+    "fiends": "patient things that collect on bargains",
+    "dragons": "ancient horrors asleep beneath the land"
+  },
+  "damage_looks": {
+    "radiant": "a pale light that burns whatever it reveals",
+    "necrotic": "sudden rot and withering",
+    "force": "an unseen hand, striking hard"
+  },
+  "rename_classes": true,
+  "avoid": ["Cthulhu Mythos names", "jokes", "explicit gore", "real religions", "mental illness as a monster trait"]
+}
